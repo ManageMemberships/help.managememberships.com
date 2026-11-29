@@ -35,6 +35,8 @@ Open flags are listed newest workout first. Each flag shows:
 
 Click **Open** to go to that workout on the client's **Logs** tab.
 
+![Open performance flags with the rule, headline, Did and Planned, and actions](/img/training/flags-open.png)
+
 ---
 
 ## Handling a Flag
@@ -53,6 +55,8 @@ If another coach handled the flag first, you'll see **This flag was already hand
 
 A handled flag can't be reopened.
 
+![Handled flags: Acknowledged by you on 30 Nov, and Acted by Leo Park on 17 Nov](/img/training/flags-handled.png)
+
 ### Update max
 
 1. Click **Update max** on the flag.
@@ -62,6 +66,8 @@ A handled flag can't be reopened.
    - The **Weight** starts with the estimate from the flagged set, but only when it's above the max on file. Otherwise it starts empty, with a note such as *This set's estimate (~235 lb) isn't above the max on file.*
 3. Enter or change the **Weight**, the **Unit** and the **From** date (today by default, and not later than today).
 4. Click **Save max**.
+
+![Update max form started from the flagged set's estimate of about 230 lb](/img/training/flags-update-max.png)
 
 You'll see **Max updated**. The flag moves to **Handled** as *Acted by …*. On the client's **Maxes** tab, the new max is marked *from a performance flag*. Workouts that aren't saved yet use the new max. See [Training Maxes and Weight Ranges](training-maxes.md#saving-a-clients-training-max).
 
@@ -78,6 +84,8 @@ Every gym starts with three rules, all turned on. You can turn each one off or c
 | **AMRAP above expectations** | An AMRAP set planned at a percent of the training max (for example *amrap* at *80%*) is done for at least this many reps, at that weight or heavier. | 10 reps |
 | **Implies a higher max** | The set's estimated max is above the training max on file. The estimate is worked out from the weight, the reps (1 to 12) and the RPE the member logged (or RPE 10 if they logged none). | — |
 | **Easier than prescribed** | The logged RPE is at least this far below the planned RPE, with the planned reps, at the planned weight or heavier. | 2 RPE |
+
+![The three built-in rules, all on, with their numbers](/img/training/flags-built-in-rules.png)
 
 The built-in rules only check sets that:
 
@@ -100,6 +108,8 @@ If a member saves the workout again, its open flags are checked again. Flags a c
 Owners and managers choose what raises a flag on **Add-ons → Training → Settings → Flag rules**. Other coaches can see the card, with *Only the gym's owner or a manager can change these.*
 
 Changes apply from the **next saved workout**. Workouts saved before don't get new flags, and their flags don't change, until they're saved again.
+
+![The Flag rules card with the built-in rules and the gym's own rules, one turned off](/img/training/flags-flag-rules.png)
 
 ### Built-in rules
 
@@ -124,6 +134,8 @@ Your gym can have up to **20** rules of its own. The card shows how many you hav
 6. Click **Save rule**.
 
 You'll see **Rule added**. *It applies from the next saved workout.*
+
+![Add flag rule filled in: a bench single at RPE 7 or less when RPE 9 is planned](/img/training/flags-add-rule.png)
 
 | What to flag | Its fields |
 |---|---|
