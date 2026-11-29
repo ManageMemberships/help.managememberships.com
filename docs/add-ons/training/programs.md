@@ -23,6 +23,8 @@ Each program shows:
 - how many **members** are on it, with their initials
 - when it was last **Updated**
 
+![The Programs tab listing three programs, with week 1's strip, members and buttons](/img/training/programs-list.png)
+
 | Button | What it does |
 |---|---|
 | **Edit** | Opens the program builder. |
@@ -46,15 +48,21 @@ A program that someone is on right now can't be deleted. You'll see **This progr
 
 When you first save, **weeks 2 onward start as a copy of week 1**. After that, you can change each week on its own.
 
+![New program details: Program name, Length from 1 to 6 weeks, and Description](/img/training/programs-new-program.png)
+
 ---
 
 ## Weeks
 
 Once a program is saved and is longer than one week, tabs for **Week 1**, **Week 2** and so on appear at the top. You edit **one week at a time**.
 
+![The program builder: week tabs, the week's day tiles and Monday's exercises](/img/training/programs-builder.png)
+
 - If you change a week and then open another one, you're asked **Save Week \{n\} first?** Choose **Save**, **Discard** or **Stay**.
 - **Making a program longer** adds the new weeks as copies of the current last week.
 - **Making it shorter** deletes the plans of the weeks you cut when you save. Logged workouts are not affected. You can't make a program shorter than the last week a member has logged.
+
+![Asked to save Week 1 first, with Stay, Discard and Save](/img/training/programs-save-week-first.png)
 
 ### Copy week
 
@@ -65,6 +73,8 @@ Use **Copy week** to copy the week you're on into later weeks, for example to bu
 3. Under **RPE, each week**, choose **No change**, **+0.5** or **+1**.
 4. When asked **Replace … with week \{n\}?**, click **Copy week**.
 
+![Copy week menu: pick the later weeks and the RPE step](/img/training/programs-copy-week.png)
+
 With **+0.5**, the target RPE goes up by 0.5 in the next week, by 1 in the week after, and so on, never above 10. Sets without an RPE stay blank. Only RPE changes.
 
 If you have unsaved changes, you're asked to save the week first.
@@ -74,6 +84,8 @@ If you have unsaved changes, you're asked to save the week first.
 ## Workout Days
 
 Each week shows seven day tiles, Mon to Sun. A day with no workout reads **Rest day**.
+
+![Day tiles Monday to Sunday, with the day options menu open on Wednesday](/img/training/programs-workout-days.png)
 
 - **Add a workout:** click a rest day, then **Add workout**. Each weekday can have one workout.
 - **Title:** give the day a title such as *Lower body*. It's optional, up to 80 characters.
@@ -94,6 +106,8 @@ Members' logs always stay as history when you replace, move or delete a day.
 1. Click **Add exercise** and search your exercise library (**Search your exercises**). You can filter by **Equipment** or **Muscle**.
 2. Pick the exercise. It starts with 3 sets of 10 reps. If it isn't in the library, click **+ Add custom exercise "…"** to add it to your gym's library.
 
+![Adding an exercise: search the library and filter by Equipment or Muscle](/img/training/programs-exercise-picker.png)
+
 On each exercise you can:
 
 - choose how it's **Measured by** (see below)
@@ -105,6 +119,8 @@ On each exercise you can:
 
 A day can have up to 30 exercises.
 
+![An exercise row in the builder with its video tile](/img/training/programs-play-video.png)
+
 ### Measured by
 
 Each exercise row is measured one of four ways. A new row starts with the exercise's own setting from the [Exercises](exercises.md#measured-by) tab, and you can change it on the row with **Measured by**.
@@ -115,6 +131,8 @@ Each exercise row is measured one of four ways. A new row starts with the exerci
 | **Reps** | Sets × reps, with no weight, for example push-ups |
 | **Time** | Sets × a time, for example a plank |
 | **Distance** | Sets × a distance, for example a row. Choose **m**, **km** or **mi** on the row. Numbers are never converted between units. |
+
+![A row measured by distance, with m, km and mi](/img/training/programs-measured-by.png)
 
 If changing a row's type would clear values you typed, you're asked **Change how \{exercise\} is measured?** first. The number of sets, rest and RPE always stay. Between Weight and Reps, the reps stay too.
 
@@ -139,6 +157,8 @@ Click **Add set** to add a set (it copies the last one), or **✕** to remove on
 
 Members see the plan in one line, for example *3 × 8 @ 135 lb* or *3 sets · 8/8/6*.
 
+![A weight row's sets: Reps, Weight, Rest and RPE, one row per set](/img/training/programs-sets.png)
+
 ### Quick fill
 
 Type the sets in the **Quick fill** box and click **Fill**, or press Enter:
@@ -158,15 +178,21 @@ Type the sets in the **Quick fill** box and click **Fill**, or press Enter:
 
 You can write the "x" as `x`, `×` or `*`. A weight or RPE only changes the sets when you type one. `@0` clears the weight.
 
+![Quick fill box with 4x8 @40 rpe8 typed, before clicking Fill](/img/training/programs-quick-fill.png)
+
 ### AMRAP sets
 
 To plan a set as **AMRAP** (as many reps as possible), type *amrap*, *amrap+*, *max* or *max reps* in its **Reps** box. Upper and lower case don't matter. For example, Quick fill `3 x amrap @ 135`.
 
 The member enters the reps they did. On a Weight row, a saved AMRAP set also shows an **estimated max**. See [AMRAP estimated max](training-maxes.md#amrap-estimated-max).
 
+![A bench row whose last set is planned as amrap at 75%](/img/training/programs-amrap.png)
+
 ### Basing a row on a lift
 
 If you plan weights from each athlete's training max, choose a lift under **Based on** and enter a multiplier in the **×** box. The multiplier can be 0.05 to 2, for example 0.9.
+
+![A squat row based on the Squat lift with a multiplier of 1; each set shows its share of the lift](/img/training/programs-based-on-lift.png)
 
 A set gets a calculated weight in one of two ways:
 
@@ -174,6 +200,8 @@ A set gets a calculated weight in one of two ways:
 - **A typed percent:** a weight such as *70%* or *72.5%*. The set shows its share of the lift with the multiplier, for example *63% of Bench* for 70% at × 0.9. A member with a training max sees **one weight** worked out from it.
 
 A member without a max for the lift sees the share of the lift instead.
+
+![With Show weights for set to Priya Shah, the squat sets show 160–165 lb and the bench sets 100 lb](/img/training/programs-show-weights.png)
 
 If a set has neither, the row says *Sets with no RPE or % get no calculated weight.*
 
@@ -183,6 +211,8 @@ Any other weight you type on a set always wins (**Typed weight used**). See [Tra
 
 To group exercises that are done back to back, click **Link as superset** between two neighbouring exercises. The group is labelled **Superset A · 2 exercises**, and you can link more. Click **Unlink** to split them.
 
+![Superset A: dumbbell row and push-ups linked, with an Unlink button](/img/training/programs-supersets.png)
+
 Members see the group together, with *Do these back to back: one set of each, then the next set.* They still log each exercise on its own.
 
 ---
@@ -190,6 +220,8 @@ Members see the group together, with *Do these back to back: one set of each, th
 ## Saving
 
 The top bar shows **Unsaved changes** or **Saved**.
+
+![The builder's top bar with Unsaved changes, Discard, Save to all weeks and Save program](/img/training/programs-saving-bar.png)
 
 - Click **Save program** to save. If something needs fixing, you'll see **Some fields need a look**. Nothing is saved until you fix the marked fields.
 - Click **Discard** to drop your changes.
@@ -199,6 +231,8 @@ The top bar shows **Unsaved changes** or **Saved**.
 **Saving changes the program for everyone on it.** The **On this program** card shows how many members that is: *Saving updates their next workouts. Logged workouts don't change.* To change the plan for one member only, use [Edit plan](client-page.md#edit-plan-personal-plans).
 
 Click **Assign to more members** to open the Assign dialog. If you have unsaved changes, clients get the saved version.
+
+![On this program card: 4 members, saving updates their next workouts](/img/training/programs-on-this-program.png)
 
 ---
 

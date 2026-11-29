@@ -34,6 +34,8 @@ It has two buttons:
 
 The tabs are **Logs**, **Progress**, **Body weight & photos** and **Maxes**.
 
+![A client's page header: program, week, last workout, Edit plan and Change program](/img/training/client-page-header.png)
+
 ---
 
 ## Logs
@@ -46,6 +48,8 @@ The left side lists the program **week by week**, newest first. The current week
 - an opening date, such as *Opens 23 Nov*, for a week that isn't open yet
 
 Each day shows **Logged**, a count such as *2 of 5*, **Today**, **Upcoming** or **Not logged**. Click a day to see that workout.
+
+![The program week by week, with the current week marked Now](/img/training/client-page-logs.png)
 
 ### The workout
 
@@ -61,15 +65,21 @@ The workout card shows:
 
 On a wide screen you also see **Best weight** (with a chart), **Personal records** and **Body weight** cards. For an exercise that isn't measured by weight, the first card reads **Best reps**, **Best time** or **Best distance**.
 
+![A logged workout: planned sets next to each logged set, PR badges and the AMRAP estimate](/img/training/client-page-workout.png)
+
 Planned weights on rows based on a lift are worked out from the client's training max. A workout that's already saved keeps the max it was planned with, though changes to your rounding settings or the program's sets still apply. See [Saved workouts keep their max](training-maxes.md#saved-workouts-keep-their-max).
 
 ### Open week now
 
 Each week opens for members on its Monday. To let a client start the next week early, click **Open week N now**, then **Open week N**. They can see and log it straight away. They aren't notified, and only the next locked week can be opened.
 
+![Confirming Open week 4 now for a client](/img/training/client-page-open-week.png)
+
 ### Ended programs
 
 An ended program opens read-only, and its comments are closed. If exercises were removed from the program after the client logged them, those logs are listed under **Logged for exercises no longer in the program**.
+
+![An ended program opened read-only, with comments closed](/img/training/client-page-ended-program.png)
 
 ---
 
@@ -77,7 +87,11 @@ An ended program opens read-only, and its comments are closed. If exercises were
 
 The **Progress** tab shows every exercise the client has logged, across all their programs, with their personal records and best set. Click an exercise to see a chart and its full history (**Date**, **Program**, **Sets**, **Best**).
 
+![One exercise's chart and history on the Progress tab](/img/training/client-page-progress.png)
+
 If readiness check-ins are on, a **Readiness** chart shows each workout's score. The dashed line is your low-readiness threshold.
+
+![Readiness chart with the dashed low-readiness line](/img/training/client-page-readiness.png)
 
 A **personal record (PR)** is a set that beats every earlier day in one of these ways:
 
@@ -94,6 +108,8 @@ The first day an exercise is logged is never a PR, and a tie is never a PR. Time
 ## Body Weight
 
 The **Body weight & photos** tab shows a chart and every weigh-in, with who added it.
+
+![Body weight chart, every weigh-in including one added by a coach, and the Add a weigh-in form](/img/training/client-page-body-weight.png)
 
 To add a weigh-in:
 
@@ -112,6 +128,8 @@ Save the client's training max for each lift here. Planned weights on rows that 
 
 The **Training maxes** card shows each lift's current max, who set it and when, and a **History** of every entry, including deleted ones. A max updated from a [performance flag](performance-flags.md) is marked *from a performance flag*. See [Saving a Client's Training Max](training-maxes.md#saving-a-clients-training-max).
 
+![Training maxes card with history, including a max from a performance flag and a deleted entry](/img/training/client-page-maxes.png)
+
 ---
 
 ## Edit Plan (Personal Plans)
@@ -121,6 +139,8 @@ Normally everyone on a program follows the same plan, and changing the program c
 1. On their page, click **Edit plan**.
 2. When asked **Edit \{name\}'s plan?**, click **Edit plan**. This makes a **personal copy** of their program, and their logs move onto it.
 3. The program builder opens for their plan. Change their weeks, days, exercises and sets, then click **Save plan**.
+
+![Confirming Edit plan, which makes a personal copy of the program](/img/training/client-page-edit-plan.png)
 
 What to know about personal plans:
 
@@ -132,6 +152,8 @@ What to know about personal plans:
 - Personal plans don't appear on the **Programs** tab. If you assign a new program with **Replace their current program** ticked, the personal plan ends and its history is kept.
 
 To keep editing the same plan later, click **Edit plan** again.
+
+![A personal plan in the builder: the Personal plan card and Reset week 4 to template](/img/training/client-page-personal-plan.png)
 
 ---
 

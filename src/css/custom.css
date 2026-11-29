@@ -36,3 +36,13 @@
   --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.08); /* soft light bg for code highlight */
 
 }
+
+/* Training help screenshots: on the Training pages only (Docusaurus rewrites image URLs to /assets/images/, so scope by page). */
+html[class*='docs-doc-id-add-ons/training/'] .theme-doc-markdown img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.25rem auto;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+}

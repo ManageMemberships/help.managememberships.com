@@ -30,6 +30,8 @@ Use the chips to filter: **All**, **On a program**, **No program** and **Needs a
 
 Click **Member** to sort by name. You can show 25, 50 or 100 clients per page.
 
+![The Clients tab: filter chips, each client's program, progress and last workout](/img/training/clients-tab.png)
+
 Each row has:
 
 - **Assign program**, or **Change program** if the client already has one
@@ -45,6 +47,8 @@ Each row has:
 3. Under **Members**, search your active members and staff by name or email, and pick one or more. Anyone who is already that coach's client shows **Already a client**.
 4. Click **Flag clients**.
 
+![Flag clients dialog: choose the coach, then pick members](/img/training/clients-flag-clients.png)
+
 A member can be a client of more than one coach.
 
 Owners, managers, staff and accountants can be clients too, for example a coach's colleague or an owner trying out a program. A staff client can be assigned a program and uses **My Training** and **My progress** in the member portal, like a member. Staff clients don't get the program email, comment emails or push notifications.
@@ -52,6 +56,8 @@ Owners, managers, staff and accountants can be clients too, for example a coach'
 ### Unflagging
 
 Click **⋯ → Unflag** and confirm.
+
+![Confirming Unflag for a client](/img/training/clients-unflag.png)
 
 - If the member has other coaches, they stay with those coaches and their program stays the same.
 - If this was their last coach, their current program ends too. Its history is kept.
@@ -85,11 +91,15 @@ Then:
 
 You can assign up to 100 members at a time.
 
+![Assign program dialog: who, program, start date and the summary](/img/training/clients-assign.png)
+
 ### What the member gets
 
 - An email, **Your new program: \{program\}**, with an **Open My Training** button.
 - On Core plans and above, a push notification as well.
 - A **Training** link in their member portal.
+
+![The member portal menu on a phone, with the Training link](/img/training/members-portal-menu.png)
 
 See [For Members](for-members.md).
 

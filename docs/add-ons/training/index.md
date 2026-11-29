@@ -20,7 +20,13 @@ Training is **off by default**. An owner or manager turns it on from the [Market
 2. On the **Training** card, click **Enable**.
 3. In the **Turn Training on for your gym?** box, click **Turn on**.
 
+![The Training card in the Marketplace, marked Beta and Off, with Enable](/img/training/index-marketplace-card.png)
+
+![Confirming Turn Training on for your gym?](/img/training/index-turn-on-dialog.png)
+
 An **Add-ons** menu now appears after **Calendar**, with a **Training** link.
+
+![The Add-ons menu after Calendar, with Training marked Beta](/img/training/index-add-ons-menu.png)
 
 To turn it off, click **Disable**, then **Turn off**. Nothing is deleted: programs, clients and logs come back when you turn Training on again.
 
@@ -39,6 +45,8 @@ Only coaches see **Training** in the **Add-ons** menu.
 :::note
 The **Trainer/Available for Classes** checkbox isn't shown on Free and Basic (Starter) plans, so you can't mark new trainers there. Staff who were already marked as trainers, for example before a plan change, can still coach.
 :::
+
+![Edit user panel for a staff member with Trainer/Available for Classes ticked](/img/training/index-staff-trainer-checkbox.png)
 
 | Task | Owners and managers | Trainers | Members |
 |---|---|---|---|
@@ -69,7 +77,11 @@ Go to **Add-ons → Training**. The tabs are:
 | **Exercises** | Your exercise library and demo videos. See [Exercise Library and Demo Videos](exercises.md). |
 | **Settings** | Weight ranges, readiness check-in, Needs attention, flag rules and lifts. See [Training Settings](#training-settings) below. |
 
+![The Training tabs: Programs, Clients, Recent workouts with a red dot, Needs attention 5, Flags 3, Exercises and Settings](/img/training/index-training-tabs.png)
+
 On a phone, the tabs are one row that you swipe sideways.
+
+![On a phone, the Training tabs are one row you swipe sideways](/img/training/index-training-tabs-phone.png)
 
 ---
 
@@ -80,6 +92,8 @@ On a phone, the tabs are one row that you swipe sideways.
 3. **Flag your clients** on the **Clients** tab.
 4. **Assign the program.** Members get an email, and a **Training** link appears in their member portal.
 5. **Follow up** on **Recent workouts**, **Needs attention** and **Flags**, and open a client's page to see their logs and progress.
+
+![The Programs tab with the gym's programs](/img/training/programs-list.png)
 
 Optional: if you plan weights from each athlete's training max, set up **Lifts** and save each client's maxes. See [Training Maxes and Weight Ranges](training-maxes.md).
 
@@ -97,6 +111,8 @@ Click the **Settings** tab. Every coach can see it, but **only the gym's owner o
 | **Flag rules** | Which saved sets raise a flag on the Flags tab | [Performance Flags and Flag Rules](performance-flags.md#flag-rules) |
 | **Lifts** | The lifts that program rows and training maxes are based on | [Training Maxes and Weight Ranges](training-maxes.md#lifts) |
 
+![The Training Settings page with its five cards](/img/training/index-settings.png)
+
 ### Readiness check-in
 
 Before a workout, members can rate how ready they feel, from 1 to 5, where **5 is always best**. It's optional for members, never blocks logging, and **never changes planned weights**.
@@ -106,6 +122,8 @@ Before a workout, members can rate how ready they feel, from 1 to 5, where **5 i
 | **Ask members for a readiness check-in** | Turns the check-in on or off for your gym | On |
 | **Questions** | Which questions are asked: Sleep, Energy, Stress, Soreness, Mood, Fatigue. Tick at least one. | Sleep, Energy, Stress, Soreness |
 | **Low readiness at or below** | 1.5, 2.0, 2.5 or 3.0. At or below this, the score shows red; from 3.5 it shows green, and amber in between. | 2.5 |
+
+![Readiness check-in settings: on, four questions ticked, low at 2.5](/img/training/index-readiness-settings.png)
 
 Click **Save readiness**. Turning the check-in off or unticking a question deletes nothing.
 

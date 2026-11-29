@@ -27,6 +27,8 @@ Owners and managers manage lifts on **Settings → Lifts**:
 
 Lifts can't be deleted.
 
+![Lifts card: Squat, Bench and Deadlift, with rename, archive and Add lift](/img/training/maxes-lifts.png)
+
 ---
 
 ## Basing a Program Row on a Lift
@@ -40,6 +42,8 @@ Lifts work on rows measured by **Weight** only. A set gets a calculated weight i
 
 To make an exercise start out based on a lift every time you add it, set its **Default lift** on the [Exercises](exercises.md#default-lift) tab.
 
+![A squat row based on the Squat lift](/img/training/programs-based-on-lift.png)
+
 ---
 
 ## Saving a Client's Training Max
@@ -52,6 +56,8 @@ Trainers save maxes for their own clients. Owners and managers can save them for
 
 The weight must be above 0 and up to 2,000 lb (907 kg), with up to 2 decimals.
 
+![Add a max form: lift, weight, unit and From date](/img/training/maxes-add-a-max.png)
+
 **Each workout uses the max in effect on its date.** A new max changes the weights for workouts from its **From** date on. Earlier weeks keep the weights they had.
 
 ### The Training maxes card
@@ -59,6 +65,8 @@ The weight must be above 0 and up to 2,000 lb (907 kg), with up to 2 decimals.
 Each lift shows its current max, who set it and when, for example *Bench 165 lb since Mon 16 Nov · set by Casey Coach on 19 Nov*. A lift with no max shows **Not set**.
 
 Click **History (N)** to see every entry for the client, for example *Added by Casey Coach on 19 Nov*. A max that a coach saved from a [performance flag](performance-flags.md#update-max) is marked *· from a performance flag*.
+
+![Training maxes card with history](/img/training/client-page-maxes.png)
 
 ### Deleting a max
 
@@ -69,6 +77,8 @@ A max can't be edited. To fix a wrong one, delete it and add the right one.
 
 Workouts that aren't saved yet use the max before it again. Saved workouts keep the max they were planned with. The entry stays in the history, greyed out with its weight struck through, as *Deleted by … on …*.
 
+![Confirming Delete this max?](/img/training/maxes-delete-max.png)
+
 ### Saved workouts keep their max
 
 **A workout that's already saved keeps the max it was planned with.** Its planned weights are worked out with the maxes as they were when the member first saved it. A max you add later with an earlier **From** date, or a max you delete, doesn't change it. Saving the workout again doesn't change this either.
@@ -78,6 +88,8 @@ Only the max is kept. If you change your **Weight ranges** settings or the progr
 ### What members see
 
 Members see their current maxes on **My progress**, in a **Training maxes** card: *Your coach sets these. Your planned weights are worked out from them.* They can't change them. See [For Members](for-members.md#my-progress).
+
+![The member's Training maxes card on My progress: set by the coach](/img/training/maxes-member-card.png)
 
 ---
 
@@ -95,6 +107,8 @@ For each set based on a lift:
 - 304.8 × 97% = 295.7, which rounds up to **300**
 
 The member sees **300–305 lb**.
+
+![The member sees the range worked out from their max](/img/training/members-log-sets.png)
 
 The range is in the same unit as the max and is never converted. If the bottom and top come out the same, only one number shows.
 
@@ -114,9 +128,13 @@ It gives **one weight**, rounded to the **nearest** step (not up), with no low e
 | The client has no max for the lift yet | The share of the lift, for example *76.2% of Bench*, or the typed *70%*. On My Training the member sees *No Bench max yet. Ask your coach to set it.* |
 | There's no typed percent, and the reps are text (like *amrap*) or there's no target RPE | No calculated weight |
 
+![With no Bench max, the member sees: No Bench max yet. Ask your coach to set it.](/img/training/maxes-no-max.png)
+
 ### The member's weight boxes
 
 On My Training, when nothing is saved yet for an exercise, each weight box **starts with the plan's weight**: the top of the range (*300–305 lb* fills **305**), a typed percent's weight, or a number the coach typed. These weights are grey, with *Grey weights are from your plan.*, until the member types over them.
+
+![Grey weights from the plan](/img/training/members-planned-weights.png)
 
 **If the member saves without changing a box, that weight is logged.** It counts like any other weight, in PRs, charts and history.
 
@@ -130,6 +148,8 @@ When a member saves an [AMRAP set](programs.md#amrap-sets) on a row measured by 
 
 - The member sees it under the set on My Training, for example *Estimated max ~285 lb*.
 - Coaches see it on the client's **Logs** tab after the set, for example *≈ 285 lb max*.
+
+![The estimated max under a saved AMRAP set](/img/training/members-amrap.png)
 
 **How it's worked out:** the weight divided by the RPE chart's percent for the reps done, at the RPE the member logged (or RPE 10 if they logged none). It's **rounded down** to your rounding step, in the unit the set was logged in.
 
@@ -156,6 +176,8 @@ Owners and managers set these on **Settings → Weight ranges**:
 The card says: *Weight ranges round up to the next step. A typed percent, such as 70%, rounds to the nearest step.* The same rounding step is used for the AMRAP estimated max, which rounds down.
 
 The card shows a live example as you change these. Click **Save ranges**.
+
+![Weight ranges settings: low end 97%, rounding 5 lb and 2.5 kg, with a live example](/img/training/maxes-weight-ranges.png)
 
 ---
 

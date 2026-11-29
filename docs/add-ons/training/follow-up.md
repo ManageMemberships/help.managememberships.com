@@ -35,6 +35,8 @@ Each row shows the client, the workout and program, the **Week · day**, and whe
 
 Click a row to open the client's page at that workout. Use **Search clients** to find a client by name.
 
+![Recent workouts list with New reply, New, PR, Readiness Low and Felt badges](/img/training/follow-up-recent-workouts.png)
+
 A **red dot** on the tab means something new. Opening the tab clears the dot. The **New** badges show during that visit and are gone the next time you open the tab.
 
 ---
@@ -46,6 +48,8 @@ Open a workout on the client's **Logs** tab.
 - Type in **Comment on this workout…** and click **Post**.
 - Click **Thumbs-up**. It changes to **Thumbs-up given**. Click it again to take it back.
 - You can **Edit** your own comments. Anyone can **Delete** their own comments, and owners and managers can delete any comment.
+
+![A workout's comments with the coach's own reply (shown as You) and Thumbs-up given](/img/training/follow-up-comments.png)
 
 The member sees your comments and thumbs-up on My Training and can reply in the same thread. Once a program has ended, its comments are closed.
 
@@ -84,6 +88,8 @@ Click a reason chip to filter the list. Each client has:
 - **Open**, which goes to their page at the most relevant workout
 - **Assign program**, when their program has finished or they have none
 
+![Needs attention list with reason chips and five clients](/img/training/follow-up-needs-attention.png)
+
 ### Needs attention settings
 
 Owners and managers set these on **Settings → Needs attention**:
@@ -96,6 +102,8 @@ Owners and managers set these on **Settings → Needs attention**:
 | **Unanswered reply** | Shows members who wrote and have had no coach comment since | On |
 
 Low readiness uses the threshold set in **Readiness check-in**. Click **Save needs attention**.
+
+![Needs attention settings: look back, no workout after, Hard workout and Unanswered reply](/img/training/follow-up-needs-attention-settings.png)
 
 ---
 
