@@ -219,9 +219,9 @@ Members see the group together, with *Do these back to back: one set of each, th
 
 ## Saving
 
-A new program, and a program no member is on yet, **saves itself** as you work (see [Autosave](#autosave)). A program members are on, and a member's personal plan, are saved only when you click **Save program** (**Save plan**) or **Save to all weeks**.
+A new program, and a program no member is on yet, **saves itself** as you work (see [Autosave](#autosave)). A program members are on, and a member's personal plan, are saved only when you click **Save program** (**Save plan**), **Save to all weeks**, or **Save** when you're asked **Save Week \{n\} first?**
 
-The top bar shows **Unsaved changes** or **Saved**.
+On a program members are on, or on a personal plan, the top bar shows **Unsaved changes** or **Saved**.
 
 ![The builder's top bar with Unsaved changes, Discard, Save to all weeks and Save program](/img/training/programs-saving-bar.png)
 
@@ -238,7 +238,9 @@ Click **Assign to more members** to open the Assign dialog. If you have unsaved 
 
 ### Save to all weeks
 
-On a saved program with more than one week, **Save to all weeks** saves the week you're on and makes the same changes in the program's other weeks. On a phone the button reads **All weeks**.
+On a saved program with more than one week that members are on, and on a personal plan, **Save to all weeks** saves the week you're on and makes the same changes in the program's other weeks. On a phone the button reads **All weeks**.
+
+On a program no member is on yet, you'll see the **Change all weeks** toggle instead (see [Autosave](#autosave)).
 
 1. Make your changes in one week.
 2. Click **Save to all weeks**.
@@ -259,7 +261,7 @@ A new program, and a program no member is on yet, saves itself as you work. You 
 - **Couldn't save** means the save didn't go through, for example when the connection dropped. Your changes stay on the page. Click **Save program** to try again.
 - The **On this program** card reads *No members yet · Changes save as you go. Once a member is on it, changes wait for Save.*
 
-**Change all weeks.** On these programs, **Save to all weeks** is replaced by a **Change all weeks** button (**All weeks** on a phone). While it's on, every save also makes your changes in the other weeks, the same way Save to all weeks does. It's on while you build a new program, and off when you open an existing one.
+**Change all weeks.** On these programs, **Save to all weeks** is replaced by a **Change all weeks** toggle (**All weeks** on a phone). While it's on, every save also makes your changes in the other weeks, the same way Save to all weeks does. It's on while you build a new program, and off when you open an existing one.
 
 **When a member is assigned.** Once a member is on the program, autosave turns off and you see **Autosave is off**: *A member is on this program now. Your changes are saved when you press Save.* From then on, the program is saved only when you click **Save program** or **Save to all weeks**, so members never get half-finished changes. A member's personal plan never saves itself.
 
