@@ -44,7 +44,7 @@ A program that someone is on right now can't be deleted. You'll see **This progr
    - **Length**, from **1 wk** to **6 wk**. New programs start at 4 weeks.
    - **Description (optional)**.
 3. Build week 1's days, exercises and sets (see below).
-4. Click **Save program**.
+4. Once the program has a name, it saves itself as you work (see [Autosave](#autosave)). You can also click **Save program** at any time.
 
 When you first save, **weeks 2 onward start as a copy of week 1**. After that, you can change each week on its own.
 
@@ -58,7 +58,7 @@ Once a program is saved and is longer than one week, tabs for **Week 1**, **Week
 
 ![The program builder: week tabs, the week's day tiles and Monday's exercises](/img/training/programs-builder.png)
 
-- If you change a week and then open another one, you're asked **Save Week \{n\} first?** Choose **Save**, **Discard** or **Stay**.
+- If you change a week and then open another one, you're asked **Save Week \{n\} first?** Choose **Save**, **Discard** or **Stay**. On a program with no members, the week is saved for you instead, and you're only asked if it can't be saved.
 - **Making a program longer** adds the new weeks as copies of the current last week.
 - **Making it shorter** deletes the plans of the weeks you cut when you save. Logged workouts are not affected. You can't make a program shorter than the last week a member has logged.
 
@@ -77,7 +77,7 @@ Use **Copy week** to copy the week you're on into later weeks, for example to bu
 
 With **+0.5**, the target RPE goes up by 0.5 in the next week, by 1 in the week after, and so on, never above 10. Sets without an RPE stay blank. Only RPE changes.
 
-If you have unsaved changes, you're asked to save the week first.
+If you have unsaved changes, you're asked to save the week first. On a program with no members, the week is saved for you first.
 
 ---
 
@@ -219,12 +219,14 @@ Members see the group together, with *Do these back to back: one set of each, th
 
 ## Saving
 
+A new program, and a program no member is on yet, **saves itself** as you work (see [Autosave](#autosave)). A program members are on, and a member's personal plan, are saved only when you click **Save program** (**Save plan**) or **Save to all weeks**.
+
 The top bar shows **Unsaved changes** or **Saved**.
 
 ![The builder's top bar with Unsaved changes, Discard, Save to all weeks and Save program](/img/training/programs-saving-bar.png)
 
 - Click **Save program** to save. If something needs fixing, you'll see **Some fields need a look**. Nothing is saved until you fix the marked fields.
-- Click **Discard** to drop your changes.
+- Click **Discard** to drop your changes. On a program that saves itself, this only drops what isn't saved yet.
 - If you try to leave the page with unsaved changes, you're asked **Leave without saving?**
 - If another coach saved the program while you had it open, you're asked to **Reload** it. Your unsaved changes are lost.
 
@@ -233,6 +235,33 @@ The top bar shows **Unsaved changes** or **Saved**.
 Click **Assign to more members** to open the Assign dialog. If you have unsaved changes, clients get the saved version.
 
 ![On this program card: 4 members, saving updates their next workouts](/img/training/programs-on-this-program.png)
+
+### Save to all weeks
+
+On a saved program with more than one week, **Save to all weeks** saves the week you're on and makes the same changes in the program's other weeks. On a phone the button reads **All weeks**.
+
+1. Make your changes in one week.
+2. Click **Save to all weeks**.
+3. When asked **Make these changes in every week?**, click **Save to all weeks**.
+
+Only what you changed since the last save is copied: exercises you added, removed, swapped or reordered, and the sets, reps, weights, rest, RPE and notes you edited. Everything else in the other weeks stays as it is. The message tells you which weeks changed, for example *Your changes to Week 1 were also made in weeks 2 to 4.*
+
+Unlike **Copy week**, this also changes weeks that members have already logged. Members' logs stay as history.
+
+### Autosave
+
+A new program, and a program no member is on yet, saves itself as you work. You don't need to click **Save program**, but you still can.
+
+- It saves shortly after each change, once you leave a field or click a button. It also saves when you switch weeks, use **Copy week**, click the back arrow or leave the page.
+- A new program is first saved once it has a name.
+- The top bar shows **Saving…**, then **Saved**.
+- **Not saved: …** tells you why it can't be saved yet, for example *Not saved: Give the program a name.* Fix it, and it saves.
+- **Couldn't save** means the save didn't go through, for example when the connection dropped. Your changes stay on the page. Click **Save program** to try again.
+- The **On this program** card reads *No members yet · Changes save as you go. Once a member is on it, changes wait for Save.*
+
+**Change all weeks.** On these programs, **Save to all weeks** is replaced by a **Change all weeks** button (**All weeks** on a phone). While it's on, every save also makes your changes in the other weeks, the same way Save to all weeks does. It's on while you build a new program, and off when you open an existing one.
+
+**When a member is assigned.** Once a member is on the program, autosave turns off and you see **Autosave is off**: *A member is on this program now. Your changes are saved when you press Save.* From then on, the program is saved only when you click **Save program** or **Save to all weeks**, so members never get half-finished changes. A member's personal plan never saves itself.
 
 ---
 
