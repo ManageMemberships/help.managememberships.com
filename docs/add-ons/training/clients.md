@@ -35,7 +35,7 @@ Click **Member** to sort by name. You can show 25, 50 or 100 clients per page.
 Each row has:
 
 - **Assign program**, or **Change program** if the client already has one
-- **View**, which opens the [client's page](client-page.md). It appears once the client has had a program.
+- **View**, which opens the [client's page](client-page.md).
 - **⋯ → Unflag**
 
 ---
