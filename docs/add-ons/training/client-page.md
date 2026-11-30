@@ -147,6 +147,7 @@ What to know about personal plans:
 - The original program (the **template**) and everyone else on it don't change. Later changes to the template don't reach this client.
 - The client sees no difference. The plan keeps the program's name and description.
 - You can't change the name, length or description of a personal plan. **Copy week** changes only this client's plan.
+- A personal plan doesn't save itself. Click **Save plan**, or **Save to all weeks** to make the same changes in the plan's other weeks too (see [Save to all weeks](programs.md#save-to-all-weeks)).
 - The **Personal plan** card shows which weeks differ from the template.
 - **Reset week N to template** puts a week back to the template's version. It shows **Already started** once the client has logged, checked in, written a note or commented in that week.
 - Personal plans don't appear on the **Programs** tab. If you assign a new program with **Replace their current program** ticked, the personal plan ends and its history is kept.
