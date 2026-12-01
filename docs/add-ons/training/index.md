@@ -10,6 +10,8 @@ sidebar_position: 1
 Training is marked **Beta** in the app, so things may change.
 :::
 
+**New to Training?** Start with [How to Use Training](how-to-use-training.md), or [watch the Training demo](https://demo.managememberships.com/demo/cmx2us73k0scwqm8a79eivjp5).
+
 Training is **off by default**. An owner or manager turns it on from the [Marketplace](../../settings/marketplace.md).
 
 ---
@@ -87,15 +89,7 @@ On a phone, the tabs are one row that you swipe sideways.
 
 ## Getting Started
 
-1. **Check your exercise library** on the **Exercises** tab. Every gym starts with a set of default exercises, and you can add your own.
-2. **Build a program** on the **Programs** tab: its weeks, workout days, exercises and sets.
-3. **Flag your clients** on the **Clients** tab.
-4. **Assign the program.** Members get an email, and a **Training** link appears in their member portal.
-5. **Follow up** on **Recent workouts**, **Needs attention** and **Flags**, and open a client's page to see their logs and progress.
-
-![The Programs tab with the gym's programs](/img/training/programs-list.png)
-
-Optional: if you plan weights from each athlete's training max, set up **Lifts** and save each client's maxes. See [Training Maxes and Weight Ranges](training-maxes.md).
+New coaches: follow [How to Use Training](how-to-use-training.md), from turning Training on to following up with a client.
 
 ---
 
