@@ -426,7 +426,7 @@ Each reminder is sent once. To send one yourself while the invoice is unpaid, cl
 
 #### Getting Paid
 When the member pays, open the invoice under **Financial** → **Invoices** and use:
-- **Record Payment** for the full amount, when you took the money, or
+- **Record Payment** when you took the money: enter the full amount or a partial amount, or
 - **Mark Paid**, when it was paid some other way (it doesn't record the money as revenue)
 
 Either one marks the invoice paid, moves the member's end date to the end of that period, and reactivates the member if needed. A partial payment is recorded, but the end date doesn't move until the rest is paid.
