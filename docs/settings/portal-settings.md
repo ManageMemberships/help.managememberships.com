@@ -297,6 +297,18 @@ It only applies to pauses you start **after** turning it on. For how the fee is 
 
 The longest a pause can last, as a whole number of months from **1** to **60**. Leave it **empty** for no limit. When it's set, pausing a member needs a **resume date** no more than that many months away.
 
+### Scheduled Cash Invoices
+
+When enabled, staff can put individual cash members on a billing schedule: an invoice is added on each due date and the member gets automatic reminders. Default is **off**. Existing cash members aren't affected until you turn it on and put a member on a schedule. See [Scheduled Cash Invoices](/docs/membership/members#scheduled-cash-invoices) for how to set one up and how payments work.
+
+When it's on, three reminder settings appear under it. Click **Save Settings** to keep your changes.
+
+- **Reminder: Days Before Due**: how many days before the due date the member is reminded. Default is **3**.
+- **Remind on the Due Date**: reminds the member on the due date itself. Default is **on**.
+- **Reminder: Days After Due (if unpaid)**: how many days after the due date an unpaid invoice gets one more reminder. Default is **3**.
+
+Set either number to **0** to turn that reminder off. Reminders go by email, and by text to members with a mobile number who haven't opted out of texts.
+
 ### Suppress Owner Welcome Emails
 
 When enabled, the portal owner will not receive welcome email notifications for new member signups. Anyone in **Additional Signup Notification Recipients** still gets them.
