@@ -393,6 +393,54 @@ If you charge a pause fee (set on each membership level and turned on in Portal 
 - **Where you see it:** the paused subscription's card shows, for example, *Pause fee $5.00 per month, next Nov 02, 2026*. The charge appears in [Financial Transactions](/docs/reports/financial) with a description that starts with **Pause fee**, and as an invoice on the member's account.
 - **If it fails:** a failed pause fee is retried like any other failed payment. It also counts toward **Failed Payments Before Inactive**, so the member can end up marked inactive.
 
+### 🗓️ Scheduled Cash Invoices {#scheduled-cash-invoices}
+
+Cash members who pay at the front desk can get an invoice on a regular schedule, plus automatic reminders, so staff don't have to keep track of who owes what and chase them by hand.
+
+This is optional and **off by default**. Existing cash members aren't affected until your gym turns it on in [Portal Settings](/docs/settings/portal-settings#scheduled-cash-invoices) and you put a member on a schedule.
+
+#### Putting a Member on a Schedule
+You can set up a schedule in three places:
+- **Register Cash Member** (Members → Members → **Register Cash Member**): the **Bill this member on a schedule** section appears once the "collected" box is ticked
+- **Add Manual Subscription** on the member's **Subscriptions** tab: tick **Bill this member on a schedule** in the form
+- An existing cash subscription: click **Bill on a Schedule** on its card in the member's **Subscriptions** tab, then **Save Schedule**
+
+For each schedule, set:
+- **Amount**: what the member is invoiced each time (it starts at their current rate)
+- **How often**: every 1–12 weeks or every 1–12 months
+- **Due day**: the day of the month for monthly schedules. Due days 29–31 fall on the last day of shorter months. For weekly schedules, the first invoice date sets the weekday
+
+The card then shows **Billed on a schedule** with the amount and the next invoice date, for example *$40.00 every 2 weeks (Tue) · next invoice Dec 29, 2026*. Use **Edit Schedule** to change it, including the next invoice date, or **Turn Off Schedule** to make it a plain cash membership again.
+
+#### Invoices
+On each due date, a pending invoice for the schedule amount is added to the member's account (**Financial** → **Invoices**). It shows an **Overdue** badge once the due date has passed.
+
+These invoices are paid at the front desk. They're never charged to a card and have no payment link. If the member opens the invoice, they see *"Please pay this invoice at the front desk."*
+
+#### Reminders
+The member is reminded before, on and after the due date, following the reminder settings in [Portal Settings](/docs/settings/portal-settings#scheduled-cash-invoices):
+- An **email** every time
+- A **text** as well, if they have a mobile number and haven't opted out of texts. Texts are only sent between 8am and 8pm in your gym's time zone; one that falls outside those hours waits until 8am
+
+Each reminder is sent once. To send one yourself while the invoice is unpaid, click **Send Reminder** on the invoice (**Remind** on smaller screens).
+
+#### Getting Paid
+When the member pays, open the invoice under **Financial** → **Invoices** and use:
+- **Record Payment** for the full amount, when you took the money, or
+- **Mark Paid**, when it was paid some other way (it doesn't record the money as revenue)
+
+Either one marks the invoice paid, moves the member's end date to the end of that period, and reactivates the member if needed. A partial payment is recorded, but the end date doesn't move until the rest is paid.
+
+:::info Collect Cash is blocked for members on a schedule
+Use **Record Payment** on their invoice instead, so the membership is extended once for that period.
+:::
+
+#### Stopping Billing
+- **Turn Off Schedule** stops new invoices right away
+- **Cancelling** the membership at the end of the paid period or on a date stops invoices from that date
+- Unpaid invoices don't deactivate the member on their own; what happens when someone doesn't pay is still up to your gym
+- Any pending invoices stay on the account for staff to collect or void
+
 ---
 
 ## 💰 Credit Balance Management
@@ -603,6 +651,7 @@ Delivery failures (e.g., invalid numbers, carrier blocks) also automatically opt
 - **Void** - Stop collection on a pending invoice; it's marked "Voided" and the system no longer tries to collect it. You can void one directly, or choose to void them when marking a member Inactive or cancelling a subscription (see above)
 - **Refund Processing** - Handle payment reversals
 - **Add Item / Remove** - Add an item to a pending invoice or remove one, and the invoice total changes to match. See [Adding and Removing Items on a Pending Invoice](#adding-and-removing-items-on-a-pending-invoice)
+- **Scheduled cash invoices** - Invoices created on a schedule for cash members and paid at the front desk. See [Scheduled Cash Invoices](#scheduled-cash-invoices)
 
 #### Adding and Removing Items on a Pending Invoice
 Open the member (**Members** → the member), click **Financial** in the sidebar and expand **Invoices**. Each pending invoice lists its items: the description, the quantity × unit price when the quantity is more than 1, and the amount.
@@ -695,6 +744,7 @@ For walk-in members or those preferring offline payment:
 - **Flexible Terms** - Custom membership durations
 - **Immediate Access** - Instant account activation
 - **Payment Tracking** - Record offline payments
+- **Bill on a Schedule** - Optionally put the member on a schedule as you register them, so invoices and reminders go out automatically. See [Scheduled Cash Invoices](#scheduled-cash-invoices)
 
 ### 💰 Collect Cash Payments
 Streamlined cash transaction recording:
@@ -703,6 +753,7 @@ Streamlined cash transaction recording:
 - **Tax Handling** - Proper tax calculation and reporting
 - **Balance Updates** - Immediate account credit application
 - **Every 2 weeks levels** - Each 2-week period covers 14 days, and the number you enter in **Number of 2-week periods** sets how long the payment covers
+- **Members on a schedule** - Collect Cash is blocked for them; use **Record Payment** on their invoice instead. See [Scheduled Cash Invoices](#scheduled-cash-invoices)
 
 ### 📥 Export CSV
 Download member contact info as a spreadsheet.
