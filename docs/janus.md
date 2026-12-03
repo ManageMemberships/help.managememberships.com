@@ -14,7 +14,10 @@ Janus is in beta. Check anything important before you act on it.
 
 ## Finding Janus
 
-Open your profile menu and click **Janus (Beta)**.
+There are two ways to open Janus:
+
+- Click the glowing chat bubble in the bottom-right corner of any page (tooltip **Ask Janus**) to open a small chat panel. See [Ask Janus From Any Page](#ask-janus-from-any-page).
+- Open your profile menu and click **Janus (Beta)** for the full Janus page.
 
 Only **owners** and **managers** can use Janus. Staff and accountants don't see it. If you are an owner or manager and don't see **Janus (Beta)** in your profile menu, Janus isn't available for your gym yet.
 
@@ -25,6 +28,31 @@ Only **owners** and **managers** can use Janus. Staff and accountants don't see 
 Type in the box that says **Ask Janus about your gym…** and click **SEND**, or press **Enter**. Press **Shift+Enter** to start a new line without sending.
 
 Click **New chat** to start a fresh conversation.
+
+---
+
+## Ask Janus From Any Page
+
+Click the glowing chat bubble in the bottom-right corner to ask Janus a question without leaving the page you're on. The bubble shows on every page except the Janus page itself.
+
+The top of the panel has:
+
+- **New chat**: start a fresh conversation.
+- The play icon (**Walkthroughs**): close the panel and open the interactive walkthroughs.
+- The expand icon (**Open full Janus page**): go to the full Janus page.
+- The **X**: close the panel. You can also press **Escape**.
+
+When the chat is empty, the panel shows **Ask Janus about your gym** and three suggested questions. Click one to ask it, or type in the **Ask Janus…** box and press **Enter**.
+
+A chat from the last 30 minutes opens again when you reopen the panel, for example after moving to another page. Older chats start fresh in the panel. Your latest chat still opens on the full Janus page.
+
+If your gym's data is off, Janus answers from the help pages only. The panel says so, with a link to the **Janus page**, where you can turn your gym's data on.
+
+When Janus has prepared requests, like awarding points or a refund, a bar above the message box shows how many are waiting, for example **1 request waiting for approval**. Click **Review** to open the **Approvals** page. You approve or reject requests there, not in the panel.
+
+If your gym has used its Janus allowance for the month, Janus tells you. The allowance resets on the 1st.
+
+These stay on the full Janus page: your [notes](#what-janus-should-know-about-your-gym), turning your gym's data on or off, and approving requests.
 
 ---
 
