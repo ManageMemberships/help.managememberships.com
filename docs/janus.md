@@ -16,7 +16,7 @@ Janus is in beta. Check anything important before you act on it.
 
 There are two ways to open Janus:
 
-- Click the glowing chat bubble in the bottom-right corner of any page (tooltip **Ask Janus**) to open a small chat panel. See [Ask Janus From Any Page](#ask-janus-from-any-page).
+- Click the glowing chat bubble in the bottom-right corner of any page except the Janus page itself (tooltip **Ask Janus**) to open a small chat panel. See [Ask Janus From Any Page](#ask-janus-from-any-page).
 - Open your profile menu and click **Janus (Beta)** for the full Janus page.
 
 Only **owners** and **managers** can use Janus. Staff and accountants don't see it. If you are an owner or manager and don't see **Janus (Beta)** in your profile menu, Janus isn't available for your gym yet.
@@ -52,7 +52,7 @@ When Janus has prepared requests, like awarding points or a refund, a bar above 
 
 If your gym has used its Janus allowance for the month, Janus tells you. The allowance resets on the 1st.
 
-These stay on the full Janus page: your [notes](#what-janus-should-know-about-your-gym), turning your gym's data on or off, and approving requests.
+These stay on the full Janus page: your [notes](#what-janus-should-know-about-your-gym) and turning your gym's data on or off. You approve or reject requests on the Approvals page.
 
 ---
 

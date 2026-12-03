@@ -20,5 +20,5 @@ After that you're ready to roll!  Feel free to peruse the rest of the documentat
 
 Every page in your ManageMemberships admin has a help button in the bottom-right corner:
 
-- **Owners and managers whose gym has Janus** see a glowing chat bubble (tooltip **Ask Janus**). It opens a small [Janus](./janus.md#ask-janus-from-any-page) chat on the same page.
+- **Owners and managers whose gym has Janus** see a glowing chat bubble (tooltip **Ask Janus**) on every page except the Janus page itself. It opens a small [Janus](./janus.md#ask-janus-from-any-page) chat on the same page.
 - **Everyone else** sees a round **Help** button. Click it to open the interactive walkthroughs.
