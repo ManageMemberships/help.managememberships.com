@@ -58,7 +58,7 @@ Click the **Add Funds** button at the top of the page to add balance to your tex
 
 ## How to Create a Campaign
 
-Click **"Create New"** at the top. A form will appear where you can:
+Click **"New text campaign"** at the top. A form will appear where you can:
 
 ### 1. Promotional or Announcement
 
@@ -88,6 +88,22 @@ You have two options:
 - **Wait Lists**: Instead of members, you can send the message to people who signed up for updates about certain topics (like classes or openings). Wait-list contacts who replied STOP won't receive it.
 
 If you don't select members, the system will automatically send the message to the selected waitlist group.
+
+#### Sending to all inactive members
+
+Tick **Send to all inactive members** to text every inactive member at once. Inactive members are the ones whose account is switched off, the same people the **Inactive** filter shows on the **Members** page. That includes members your staff deactivated. Deleted members are never included.
+
+- It shows a live count, and works with the **Membership Level** filter. The count is usually smaller than you'd expect, because only members with a mobile number who haven't opted out are included.
+- The usual consent rules apply (see [Who Can Receive a Campaign](#who-can-receive-a-campaign)). You can use it with **Promotional** or **Announcement**.
+- The **Selected Members** picker hides while it's ticked, the same as with **Send to every member**.
+- Only one of **Send to every member** and **Send to all inactive members** can be ticked. Ticking one unticks the other.
+- The recipient list is fixed when you save the campaign. A member who becomes active again before it sends still gets it.
+
+:::tip Win-back texts
+This is handy for a win-back message. It goes to real people and can't be undone, so check the count before you save. If you see the red **Saving will send this campaign for real** box, saving sends it.
+:::
+
+The **Send Text** box on a member's page still texts one member at a time.
 
 ### 5. Confirm Consent
 
