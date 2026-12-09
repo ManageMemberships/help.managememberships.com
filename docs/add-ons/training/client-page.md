@@ -32,7 +32,7 @@ It has two buttons:
 - **Edit plan**, to change this client's plan only (see [below](#edit-plan-personal-plans))
 - **Change program**, or **Assign program** if they have none
 
-The tabs are **Logs**, **Progress**, **Body weight & photos** and **Maxes**.
+The tabs are **Logs**, **Progress**, **Body weight & photos**, **Maxes** and **Equipment**.
 
 ![A client's page header: program, week, last workout, Edit plan and Change program](/img/training/client-page-header.png)
 
@@ -132,6 +132,12 @@ The **Training maxes** card shows each lift's current max, who set it and when, 
 
 ---
 
+## Equipment
+
+The **Equipment** tab shows what the client can train with and how many days a week they want to train. You can fill it in or change it for them, then click **Save equipment**. Exercises they can't do with their equipment show **Missing:** on the **Logs** tab and in **Edit plan**. See [Equipment Lists and Warnings](equipment.md).
+
+---
+
 ## Edit Plan (Personal Plans)
 
 Normally everyone on a program follows the same plan, and changing the program changes it for all of them. To change the plan for **one client only**:
@@ -164,3 +170,4 @@ To keep editing the same plan later, click **Edit plan** again.
 - [Training Maxes and Weight Ranges](training-maxes.md)
 - [Recent Workouts, Comments and Needs Attention](follow-up.md)
 - [Performance Flags and Flag Rules](performance-flags.md)
+- [Equipment Lists and Warnings](equipment.md)

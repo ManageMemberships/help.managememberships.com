@@ -93,6 +93,8 @@ You can assign up to 100 members at a time.
 
 ![Assign program dialog: who, program, start date and the summary](/img/training/clients-assign.png)
 
+If some of the clients are missing equipment for exercises in the program, or the program has more training days a week than they prefer, the dialog warns you. *You can still assign it.* See [Where Warnings Show](equipment.md#where-warnings-show).
+
 ### What the member gets
 
 - An email, **Your new program: \{program\}**, with an **Open My Training** button.
