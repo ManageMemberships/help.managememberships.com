@@ -33,7 +33,7 @@ Campaigns sent before per-recipient tracking was added show an estimate marked *
 
 ## Creating a Campaign
 
-Click **"Create New"** at the top to open the campaign form.
+Click **"New email campaign"** at the top to open the campaign form.
 
 ### Campaign Fields
 
@@ -55,6 +55,20 @@ Both also work in the **Subject**.
 
 #### **Membership Level**
 Filter the member list by one or more membership levels.
+
+#### **Send to all inactive members**
+Turn this on to email every inactive member at once. Inactive members are the ones whose account is switched off, the same people the **Inactive** filter shows on the **Members** page. That includes members your staff deactivated. Deleted members are never included.
+
+- It shows a live count of who will get the email, and works with the **Membership Level** filter.
+- The **Selected Members** picker hides while it's on, the same as with **Send to all active members**.
+- Only one of **Send to all active members** and **Send to all inactive members** can be on. Turning one on turns the other off.
+- The recipient list is fixed when you save the campaign. A member who becomes active again before it sends still gets it.
+
+:::tip Win-back emails
+This is handy for a win-back message. It goes to real people and can't be undone, so check the count before you save. If you see the red **Saving will send this campaign for real** box, saving sends it.
+:::
+
+The **Send Email** box on a member's page still emails one member at a time.
 
 #### **Selected Members**
 Choose which members receive the email. Click **Select All** to include everyone in the selected membership level(s).
@@ -84,3 +98,5 @@ If you're cancelling the session, you don't need a campaign: the **Cancel this s
 ## Draft Editing
 
 For campaigns that haven't been sent yet, click **Edit Draft** to open a dedicated editor where you can refine the email content, adjust the recipient list, and update the scheduled send time.
+
+If the campaign was set to **Send to all inactive members**, Edit Draft keeps those inactive members, and the recipient search there looks for inactive members.
