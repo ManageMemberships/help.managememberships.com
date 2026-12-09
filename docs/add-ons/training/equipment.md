@@ -51,7 +51,7 @@ Trainers can edit their own clients' lists. Owners and managers can edit anyone'
 3. In **Equipment for \{exercise\}**, tick everything an athlete needs to do it.
 4. Click **Save**.
 
-Leave out items that have an alternative, such as a bench or a box, so nobody is warned about something they can work around. An exercise with nothing ticked never shows a warning.
+Leave out items that have an alternative, such as a bench or a box, so nobody is warned about something they can work around. If you leave out both alternatives, a client who has neither isn't warned either, so check that yourself. An exercise with nothing ticked never shows a warning.
 
 The default exercises come already tagged, and you can change their tags. Any coach can tag exercises.
 
@@ -71,7 +71,7 @@ The **Assign program** dialog also says how many of those clients haven't saved 
 ### How warnings are worked out
 
 - A client who has **never saved** a list gets no warnings.
-- A saved list with nothing ticked means **no equipment**, so every tagged exercise warns.
+- A saved list with nothing ticked means **no equipment**, so every tagged exercise warns, except for gym items added after the client last saved their list. Those don't warn until the list is saved again (see [Your Gym's Own Equipment](#your-gyms-own-equipment)).
 - Exercises with no tags never warn.
 - An **Adjustable bench (incline/decline)** counts as a **Flat bench** too.
 - **Other equipment** is text for you to read. It doesn't cause or prevent warnings, unless you turn an entry into one of your gym's items (see [below](#reviewing-what-athletes-typed-in-other)).
