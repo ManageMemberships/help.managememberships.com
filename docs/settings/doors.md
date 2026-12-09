@@ -38,6 +38,7 @@ If you choose a custom schedule, make sure to set both:
 Once your access system is active:
 - You can **view real-time logs** of who scans in and at what time.
 - This data is useful for attendance tracking, security, or resolving disputes.
+- With [Tailgate Detection](./privacy-controls.md#tailgate-detection) on, entries where 2 or more people seem to come in on one scan are marked on the [Door Access](../reports/door-access.md#possible-tailgates) report.
 
 ---
 

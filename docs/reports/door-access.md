@@ -33,6 +33,28 @@ Use this report to identify unusual access patterns, verify member attendance, o
 
 ---
 
+## Possible Tailgates
+
+When someone scans in, the door unit takes a photo a few seconds later. With [Tailgate Detection](/docs/settings/privacy-controls#tailgate-detection) turned on, ManageMemberships checks that photo with AI (OpenAI). If 2 or more people seem to come in together on one scan, the entry is marked **Possible tailgate**.
+
+- A red **Possible tailgate** badge shows in the **Tailgate** column. Hover over it to see the reason.
+- Turn on the **Possible tailgate** filter to see only those entries.
+- Click **View Image** to open the exact photo that was checked.
+
+:::warning Warning only
+Tailgate Detection never locks, unlocks or blocks a door. It can miss some tailgates and flag some entries by mistake, so always check the photo before acting on a warning.
+:::
+
+It works best when the door camera clearly sees the doorway. If the photo doesn't show the door, nothing is flagged.
+
+### Not a Tailgate
+
+If the photo shows a false alarm, click **Not a tailgate** on the entry and confirm. The badge is removed and the entry no longer shows in the **Possible tailgate** filter.
+
+Owners and managers can always do this. Staff need both the **View Door Access Reports** and **Manage Doors** permissions (see [Staff](/docs/settings/staff)).
+
+---
+
 ## Paused Members
 
 A member whose subscription is paused is turned away at the door, the same as before. Their scan shows **Denied: membership paused** in the log, so you can tell a paused member from one with a payment problem. The member is also told by text (or by email if they have no phone number or have opted out of texts) that their scan was blocked because their membership is paused.
