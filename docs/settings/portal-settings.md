@@ -580,6 +580,12 @@ Off by default. When it is on, the status also shows next to names on Class Regi
 
 Off by default. When it is on, the status also shows next to names on Class Registrations, on the printed roster and on the Bulk Check-In screen. See [Safety Briefing](../safety-briefing.md).
 
+### Tailgate Detection
+
+*Checks each door entry photo with AI (OpenAI) and marks entries where 2 or more people seem to come in together. Warning only: it never locks or unlocks a door.*
+
+Off by default. If you don't see the toggle, it isn't available for your account yet. See [Door Access](../reports/door-access.md#possible-tailgates).
+
 ---
 
 ## Points

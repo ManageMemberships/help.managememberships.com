@@ -78,6 +78,14 @@ Off by default. See [Safety Briefing](../safety-briefing.md).
 
 ---
 
+## Tailgate Detection
+
+Also under **Privacy & Access**. The helper text reads: *Checks each door entry photo with AI (OpenAI) and marks entries where 2 or more people seem to come in together. Warning only: it never locks or unlocks a door.*
+
+Off by default. If you don't see the toggle, Tailgate Detection isn't available for your account yet. Flagged entries show on the [Door Access](../reports/door-access.md#possible-tailgates) report.
+
+---
+
 ## Notes
 
 - Resource visibility defaults to **Public** for existing resources

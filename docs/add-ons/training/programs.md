@@ -121,6 +121,8 @@ A day can have up to 30 exercises.
 
 ![An exercise row in the builder with its video tile](/img/training/programs-play-video.png)
 
+If exercises are tagged with equipment, each day shows a **Needs:** line with the equipment it needs. In a client's **Edit plan**, exercises they can't do with their equipment show **Missing:**. See [Equipment Lists and Warnings](equipment.md).
+
 ### Measured by
 
 Each exercise row is measured one of four ways. A new row starts with the exercise's own setting from the [Exercises](exercises.md#measured-by) tab, and you can change it on the row with **Measured by**.

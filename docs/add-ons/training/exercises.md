@@ -71,6 +71,12 @@ Open an exercise's **⋯** menu and click **Archive**. The exercise is hidden fr
 
 ---
 
+## Equipment
+
+Open an exercise's **⋯** menu and click **Edit equipment…** to tick the equipment an athlete needs to do it. When a client's equipment list doesn't have a ticked item, coaches usually see **Missing:** next to the exercise in the client's **Edit plan** and on their **Logs** tab. Some cases don't warn: see [How warnings are worked out](equipment.md#how-warnings-are-worked-out). The default exercises come already tagged. See [Tagging Exercises](equipment.md#tagging-exercises).
+
+---
+
 ## Default Lift
 
 If you use [training maxes](training-maxes.md), open **⋯ → Default lift…** to choose the lift this exercise is usually **Based on**, and a **Multiplier**. When a coach adds the exercise to a program, the row starts out based on that lift. Rows already in programs don't change.
@@ -128,3 +134,4 @@ The **⋯** menu also has:
 
 - [Programs and the Program Builder](programs.md)
 - [Training Maxes and Weight Ranges](training-maxes.md)
+- [Equipment Lists and Warnings](equipment.md)

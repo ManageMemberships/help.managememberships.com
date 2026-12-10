@@ -77,7 +77,7 @@ Go to **Add-ons → Training**. The tabs are:
 | **Needs attention** | Clients who need following up, with a count. Same article. |
 | **Flags** | Sets that clearly beat their plan, so a training max may be out of date, with a count. See [Performance Flags and Flag Rules](performance-flags.md). |
 | **Exercises** | Your exercise library and demo videos. See [Exercise Library and Demo Videos](exercises.md). |
-| **Settings** | Weight ranges, readiness check-in, Needs attention, flag rules and lifts. See [Training Settings](#training-settings) below. |
+| **Settings** | Weight ranges, readiness check-in, Needs attention, flag rules, lifts and equipment. See [Training Settings](#training-settings) below. |
 
 ![The Training tabs: Programs, Clients, Recent workouts with a red dot, Needs attention 5, Flags 3, Exercises and Settings](/img/training/index-training-tabs.png)
 
@@ -104,6 +104,7 @@ Click the **Settings** tab. Every coach can see it, but **only the gym's owner o
 | **Needs attention** | Which clients show on the Needs attention tab | [Recent Workouts, Comments and Needs Attention](follow-up.md#needs-attention-settings) |
 | **Flag rules** | Which saved sets raise a flag on the Flags tab | [Performance Flags and Flag Rules](performance-flags.md#flag-rules) |
 | **Lifts** | The lifts that program rows and training maxes are based on | [Training Maxes and Weight Ranges](training-maxes.md#lifts) |
+| **Equipment** | Your gym's own equipment items, and what athletes typed in Other | [Equipment Lists and Warnings](equipment.md#your-gyms-own-equipment) |
 
 ![The Training Settings page with its five cards](/img/training/index-settings.png)
 
@@ -130,4 +131,5 @@ Coaches see each workout's readiness score on **Recent workouts**, on the client
 - [Marketplace](../../settings/marketplace.md) for turning Training on or off.
 - [Staff](../../settings/staff.md) for the **Trainer/Available for Classes** checkbox.
 - [Performance Flags and Flag Rules](performance-flags.md) for the Flags tab.
+- [Equipment Lists and Warnings](equipment.md) for clients' equipment and missing-equipment warnings.
 - [For Members: My Training and My Progress](for-members.md) to share with your members.

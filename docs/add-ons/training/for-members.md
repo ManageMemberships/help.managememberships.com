@@ -24,6 +24,20 @@ The page works on a phone and on a computer.
 
 ---
 
+## My Equipment
+
+The **My equipment** card tells your coach what you can train with, so your program fits what you have. Tap **Add my equipment** (or **Update my equipment**), then:
+
+1. Tap a preset under **Start from a preset** if one fits: **Full gym**, **Garage gym**, **Basic home gym** or **Bodyweight only**. It ticks its items for you.
+2. Tick or untick anything. For dumbbells and kettlebells, you can add the heaviest you have in **Up to**.
+3. Add anything that isn't listed in **Other equipment**, for example *Sandbag, TRX straps, a weight vest*.
+4. Choose your **Preferred training days a week**.
+5. Tap **Save equipment**.
+
+The card then shows your equipment and when it was **Confirmed**. Your coach can update it too. **Clear all** unticks everything and empties **Other equipment** so you can start again. Nothing changes until you save.
+
+---
+
 ## Choosing the Week and Day
 
 - Use the arrows to change the **week**. You can open any week up to the current one. The next week opens on its Monday (for example, *Week 4 opens Mon 9 Nov*), unless your coach opens it early.
