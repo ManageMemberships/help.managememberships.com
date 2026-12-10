@@ -562,6 +562,12 @@ Enable support for managing classes and events at multiple business locations. W
 
 Enable visibility settings on resources (public, members-only, staff-only) and allow marking trainers as sensitive staff to hide them from member-facing pages.
 
+### Remote Door Unlock Time (minutes)
+
+*How long a door stays unlocked after staff or a member unlocks it remotely, before it locks itself again.*
+
+Defaults to **5 minutes**. Enter a whole number from **1 to 60**. Leave it blank, or enter 5, to use the default. A shorter time is handy for a front door you only want open long enough to walk through. Changing it applies to the next remote unlock; a door that is already unlocked keeps its original timer.
+
 ### Require Citizenship Verification
 
 *Shows each member's citizenship verification status at the top of their member page, where staff can mark it verified.*
