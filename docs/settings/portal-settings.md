@@ -349,9 +349,15 @@ If checked, members will be required to enter their birthdate during sign-up.
 When enabled, members must upload a photo at registration.
 > Especially useful for security or gym environments with 24/7 access.
 
-### Kiosk Waiver Free Membership Level
+### Kiosk Waiver Membership Level
 
 Select the membership level given to new accounts created from the kiosk waiver sign-up (`/kiosk/waiver`). These people still sign the level's agreements.
+
+- **Free level:** no charge.
+- **Paid level that doesn't renew** (**Is Recurring** off): the walk-in pays by card at the kiosk. They pay the level's price plus any signup fee. This needs Stripe card payments set up for your gym. If they aren't, you'll see a warning when you save.
+- **Recurring level** (monthly etc.): no charge at the kiosk.
+
+See [Kiosk Waiver Signup](../kiosk.md#kiosk-waiver-signup) for how a paid signup works and how to set it up.
 
 ### Require Email Verification
 
