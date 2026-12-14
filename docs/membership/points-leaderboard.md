@@ -31,6 +31,8 @@ To hide the leaderboard from members, turn off **Show Public Leaderboard** in **
 
 Your admin dashboard includes a **Leaderboard** widget showing the top 10 members by points, with the same This Month / This Year / Lifetime toggle. It's visible by default and can be hidden in [Dashboard Widgets](../settings/dashboard-widgets.md) settings.
 
+Next to the leaderboard link, a **Share** button opens a popup where you can copy the public leaderboard link, shorten it (if you have access to the URL Shortener), or download a QR code for a poster or a screen at the front desk. See [Copy, Shorten and QR code](../communication/url-shortener.md#copy-shorten-and-qr-code-next-to-your-links).
+
 ## Awarding Points Manually
 
 On any member's detail page, the **Award Points** section (Overview tab) lets staff:

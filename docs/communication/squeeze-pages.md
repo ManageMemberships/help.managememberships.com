@@ -19,7 +19,7 @@ A Squeeze Page is the right tool any time you want to collect names and contact 
 - You can follow up from the CRM, or enroll them in a [Drip Campaign](./drip-campaigns.md) automatically.
 - When a prospect joins, they convert to a member.
 
-**Example: a raffle at a community event.** Create a Squeeze Page with name, email and phone fields and a line like "Enter to win a free month." Open the page link on a tablet at your table, or print it as a QR code with any free QR generator. Everyone who enters lands in your Prospect CRM, ready for follow-up.
+**Example: a raffle at a community event.** Create a Squeeze Page with name, email and phone fields and a line like "Enter to win a free month." Open the page link on a tablet at your table, or click **Share** on the page's row and download its QR code to print. Everyone who enters lands in your Prospect CRM, ready for follow-up.
 
 :::tip
 Don't use a hidden event or a registration form to collect leads. Those create **member** records, which inflate your member count and leave you with unsigned waivers.
@@ -38,6 +38,8 @@ https://yourdomain/squeeze/{slug}
 ```
 
 The **slug** and **title** can be edited directly in the builder toolbar, or from **Settings** on the list page.
+
+To share a page, click **Share** on its row in the list (active pages only). The popup lets you copy the link, shorten it, or download a QR code. See [Copy, Shorten and QR code](./url-shortener.md#copy-shorten-and-qr-code-next-to-your-links).
 
 The slug only has to be unique within your gym. Another gym can use the same slug, and it never affects your pages or links. Within your gym, two pages can't share a slug, and a deleted page keeps its slug, so you can't give it to another page. If you pick a slug that's taken, the builder shows "That URL is already taken." and puts the old slug back, and **Settings** shows "The slug has already been taken."
 

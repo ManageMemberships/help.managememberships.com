@@ -66,6 +66,8 @@ This will insert a form that flags all submissions as interested in "kickboxing"
 
 Each page row has a **View** button that opens the live page in a new tab. This helps verify formatting or test mobile layouts.
 
+Published pages also have a **Share** button next to **View**. It opens a popup where you can copy the page's link, shorten it, or download a QR code. See [Copy, Shorten and QR code](./url-shortener.md#copy-shorten-and-qr-code-next-to-your-links).
+
 ---
 
 ## 🗂 File Uploads and Attachments

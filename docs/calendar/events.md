@@ -66,7 +66,7 @@ Click **"New"** to open the event creation form. The following fields are availa
   - **Display Name** (optional) — a friendly label (e.g., "Summer Special").
   - Each code can be used once per user. Promo codes and multi-ticket discounts do not stack.
 - **Hide from Calendar** - Keep the event private/unlisted
-- **Public Link** - Direct URL to the event's registration page (shown after saving)
+- **Public Link** - Direct URL to the event's registration page (shown after saving), with **Copy**, **Shorten** and **QR code** buttons next to it. See [Copy, Shorten and QR code](../communication/url-shortener.md#copy-shorten-and-qr-code-next-to-your-links).
 
 ---
 
