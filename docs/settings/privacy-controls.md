@@ -86,6 +86,14 @@ Off by default. If you don't see the toggle, Tailgate Detection isn't available 
 
 ---
 
+## Push notification when a member enters
+
+Also under **Privacy & Access**. The helper text reads: *Owners and managers get a push on the mobile app each time a member is granted access at a door. Core plans only.*
+
+Off by default. See [Member Entry Notifications](./doors.md#member-entry-notifications).
+
+---
+
 ## Notes
 
 - Resource visibility defaults to **Public** for existing resources

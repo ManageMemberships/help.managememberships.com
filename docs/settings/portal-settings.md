@@ -592,6 +592,12 @@ Off by default. When it is on, the status also shows next to names on Class Regi
 
 Off by default. If you don't see the toggle, it isn't available for your account yet. See [Door Access](../reports/door-access.md#possible-tailgates).
 
+### Push notification when a member enters
+
+*Owners and managers get a push on the mobile app each time a member is granted access at a door. Core plans only.*
+
+Off by default. See [Member Entry Notifications](./doors.md#member-entry-notifications).
+
 ---
 
 ## Points

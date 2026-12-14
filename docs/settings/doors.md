@@ -89,6 +89,27 @@ If a member just paid but is still showing as denied, you can force a refresh fr
 
 ---
 
+## 🔔 Member Entry Notifications {#member-entry-notifications}
+
+Get a push notification on the ManageMemberships mobile app each time a member is let in by a door scan.
+
+**To turn it on:**
+1. Go to **Settings > Portal Settings** and expand **Privacy & Access**
+2. Turn on **Push notification when a member enters**
+3. Click **Save Settings**
+
+It's off by default and only available on Core plans.
+
+**How it works:**
+- Your owners and managers get it if they're signed in to the mobile app with notifications allowed. No email or text is sent instead.
+- It reads "Door access" / "[Member name] entered [Door]".
+- It's only sent when access is granted. Refused scans don't send one.
+- Only members trigger it. Owners, managers and staff scanning in don't.
+- Unlocking a door from the app, the **Unlock** button or **Locked / Unlocked** switch on the Doors page, and **Scheduled Unlock Times** don't send one.
+- At most one notification per member per minute, even if they scan at two doors. Every scan still shows on the [Door Access](../reports/door-access.md) report (**Reports > Admin > Door Access**).
+
+---
+
 ## 📲 Denied Scan Notifications
 
 When a known member scans a door and is denied, they are automatically notified with a specific reason — no action required on your end.
