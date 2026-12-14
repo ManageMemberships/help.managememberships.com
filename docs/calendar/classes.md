@@ -260,6 +260,7 @@ Lets a member add one more class at a discount while booking this one. See [Add 
 
 #### **Public View Link**
 - After saving, a direct link to this class's public registration page is displayed.
+- Next to it are **Copy**, **Shorten** and **QR code** buttons. See [Copy, Shorten and QR code](../communication/url-shortener.md#copy-shorten-and-qr-code-next-to-your-links).
 
 #### **Reminder Settings**
 - Configure email reminders to be sent to registered members before class starts. Enter hours before class (e.g., 24, 48, 168 for 7 days).

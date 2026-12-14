@@ -19,6 +19,8 @@ The table shows all membership levels for your business. Columns include:
 | **Billing Interval** | How often the membership renews (e.g., `monthly`, `yearly`). |
 | **Active**        | A toggle indicating whether the membership is currently active or hidden from public view. |
 
+Each row also has a **Share** button. It opens a popup where you can copy the level's registration link, shorten it, or download a QR code. See [Copy, Shorten and QR code](../communication/url-shortener.md#copy-shorten-and-qr-code-next-to-your-links).
+
 ---
 
 ## 🔍 Filtering Memberships
@@ -126,6 +128,7 @@ Most levels only need a name, price, signup fee, billing interval, agreements an
 
 #### **Public Link**
 - If editing an existing membership, this will show the **registration link** users can use to sign up for it.
+- Next to it are **Copy**, **Shorten** and **QR code** buttons. See [Copy, Shorten and QR code](../communication/url-shortener.md#copy-shorten-and-qr-code-next-to-your-links).
 
 ---
 

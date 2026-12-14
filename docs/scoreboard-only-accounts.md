@@ -64,6 +64,8 @@ Since scoreboard-only members don't have logins, the leaderboard is designed to 
 Share the leaderboard link directly with your members, post it on a shared screen, or embed it wherever makes sense — no portal account needed to view it.
 :::
 
+The **Share** button on the dashboard's Leaderboard widget, and the buttons under the link on the welcome page you see after signing up, let you copy the link or download a QR code to print. **Shorten** isn't available on scoreboard-only accounts.
+
 ---
 
 ## What's Not Included

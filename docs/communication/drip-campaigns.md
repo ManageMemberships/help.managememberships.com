@@ -54,7 +54,7 @@ The time unit for the delay:
 
 #### **Channel**
 How the message is delivered:
-- **Email** - Rich text email with subject line. Supports variables: `{name}`, `{email}`, `{phone}`. Includes a link builder for creating registration or upgrade URLs with pre-filled membership levels and coupons.
+- **Email** - Rich text email with subject line. Supports variables: `{name}`, `{email}`, `{phone}`. Includes a link builder for creating registration or upgrade URLs with pre-filled membership levels and coupons. Under the **Generated URL** you can copy the link, **Shorten** it, or get a **QR code**. These always use the link you've just built. See [Copy, Shorten and QR code](./url-shortener.md#copy-shorten-and-qr-code-next-to-your-links).
 - **SMS** - Plain text message (max 160 characters per segment). Supports the same variables.
 
 #### **Active**

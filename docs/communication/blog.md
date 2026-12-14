@@ -62,6 +62,7 @@ Each blog post in the table view shows:
 | Action         | Description                                                                 |
 |----------------|-----------------------------------------------------------------------------|
 | **Edit**       | Opens a side panel with the full edit form                                 |
+| **Share**      | Opens a popup to copy, shorten or get a QR code for the post's link (published posts only). See [Copy, Shorten and QR code](./url-shortener.md#copy-shorten-and-qr-code-next-to-your-links). |
 | **View**       | Opens the live blog post in a new tab (based on your subdomain and slug)   |
 | **Toggle Published** | Instantly un/publish the post inline                                  |
 | **Toggle Member Only** | Restrict or unrestrict post visibility to members                   |

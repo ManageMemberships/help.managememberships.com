@@ -332,6 +332,8 @@ To reorder how resources appear (e.g., in dropdowns or booking interfaces), clic
 
 When editing a resource, a **Public View Link** is displayed showing the direct URL to this resource's public booking page. This link can be shared with members or embedded on your website.
 
+Next to it are **Copy**, **Shorten** and **QR code** buttons. See [Copy, Shorten and QR code](../communication/url-shortener.md#copy-shorten-and-qr-code-next-to-your-links).
+
 ---
 
 ## 👁️ Guest Viewing

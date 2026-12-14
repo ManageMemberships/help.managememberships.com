@@ -106,7 +106,7 @@ Control who gets emailed when a booking is made.
 
 Every package has a public URL you can post, email, or add to a button on your website. No login is required to view the page — members only need to log in when they click to book a specific time.
 
-**Setting → Shareable Link** — shown as a read-only field after saving the package.
+**Setting → Shareable Link** — shown as a read-only field after saving the package. Next to it are **Copy**, **Shorten** and **QR code** buttons, so you can grab the link, shorten it, or download a QR code for a flyer. See [Copy, Shorten and QR code](../communication/url-shortener.md#copy-shorten-and-qr-code-next-to-your-links).
 
 ### What members see
 
