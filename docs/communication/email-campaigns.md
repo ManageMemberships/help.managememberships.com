@@ -73,7 +73,7 @@ The **Send Email** box on a member's page still emails one member at a time.
 #### **Send to all members (active and inactive)**
 Turn this on to send one campaign to every member, active and inactive. You no longer have to create the same campaign twice.
 
-- The number under it shows how many members it reaches. Picking a **Membership Level** narrows that number.
+- The number under it shows how many members are included. Picking a **Membership Level** narrows that number.
 - It includes members your staff deactivated and members waiting for approval.
 - It covers members only. Staff, prospects, waitlist entries and deleted members don't get the email.
 - Unsubscribed members are counted in the number, but the email isn't sent to them.
