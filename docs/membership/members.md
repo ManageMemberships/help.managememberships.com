@@ -235,6 +235,10 @@ The row count and per-row quantity are both capped at 10. If a membership level 
 
 When a member upgrades or downgrades, you can change their subscription and their access in one step. You need the *Manage Memberships* permission.
 
+:::tip
+Members can also change their own level from their dashboard. See [Member Upgrade Page](./upgrade-page.md).
+:::
+
 1. On the member's **Overview** tab, pick the new level in **Membership Level**. A popup opens before anything is saved, with an **Upgrade**, **Downgrade** or **Change** badge.
 2. If the member has more than one subscription that can be switched, choose the one to switch.
 3. Choose one of the three options below and click **Confirm**. **Cancel** closes the popup and puts the dropdown back.
