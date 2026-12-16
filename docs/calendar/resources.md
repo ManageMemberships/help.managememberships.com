@@ -36,6 +36,8 @@ Click **"New Resource"** to open the resource editor panel.
 
 #### **Image**
 - Required image that helps visually identify the resource.
+- Photos of any shape are shown whole, never cropped or stretched.
+- A wide photo, at least 1200 pixels wide, looks best.
 
 #### **Description**
 - Rich text description shown during booking.
@@ -344,6 +346,41 @@ Resource pages are publicly accessible — visitors do not need to be signed in 
 - **Members** see timeslots with direct booking links, filtered by their membership level access — unless the resource's **Membership Levels** list is empty, in which case every member sees it.
 
 This makes it easy to share resource links on social media, your website, or in marketing emails without requiring login first.
+
+---
+
+## 🎟️ What Members See When They Book
+
+When a member picks a time, the booking page shows the resource with the date and time, for example **Lane 2 - Mon, Dec 21 - 1:00 PM to 2:00 PM**, so they can check it before they book.
+
+### Booking confirmed
+
+Right after booking, the member lands on their dashboard with a green **Booking confirmed** card at the top. It shows the resource, the date and the time. The card shows once, right after booking.
+
+The card has two buttons:
+
+- **Add to calendar** downloads a calendar file for that booking, which the member can open in their phone or computer calendar.
+- **View my bookings** jumps down to their **Resource Bookings** table.
+
+If a member books a time they already have, the card says **You're already booked** instead, and no second booking is made.
+
+### Resource Bookings on the dashboard
+
+The **Resource Bookings** table is on the member dashboard, right below **Your Membership**. Bookings are listed by date and time, soonest first. Members with no membership level can see it too.
+
+### When a booking is refused
+
+If a member clicks a time they can't book, the resource page shows the reason at the top, for example:
+
+> You do not have access to this resource
+
+---
+
+## 📧 Booking Confirmation Email
+
+When a member books a resource in the member portal, they get a confirmation email. Bookings made by staff don't send this email. The email shows your gym's name and the date and time of the booking, with a calendar invite attached so they can add it to their calendar.
+
+The email comes from your gym's verified sender email. If your gym doesn't have a verified sender yet, it comes from the ManageMemberships no-reply address. To set up your sender, see [Verifying your sender address](../settings/portal-settings.md#verifying-your-sender-address).
 
 ---
 
