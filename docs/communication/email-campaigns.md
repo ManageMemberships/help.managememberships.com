@@ -61,7 +61,7 @@ Turn this on to email every inactive member at once. Inactive members are the on
 
 - It shows a live count of who will get the email, and works with the **Membership Level** filter.
 - The **Selected Members** picker hides while it's on, the same as with **Send to all active members**.
-- Only one of **Send to all active members** and **Send to all inactive members** can be on. Turning one on turns the other off.
+- Only one of **Send to all active members**, **Send to all inactive members** and **Send to all members (active and inactive)** can be on. Turning one on turns the other two off.
 - The recipient list is fixed when you save the campaign. A member who becomes active again before it sends still gets it.
 
 :::tip Win-back emails
@@ -69,6 +69,17 @@ This is handy for a win-back message. It goes to real people and can't be undone
 :::
 
 The **Send Email** box on a member's page still emails one member at a time.
+
+#### **Send to all members (active and inactive)**
+Turn this on to send one campaign to every member, active and inactive. You no longer have to create the same campaign twice.
+
+- The number under it shows how many members are included. Picking a **Membership Level** narrows that number.
+- It includes members your staff deactivated and members waiting for approval.
+- It covers members only. Staff, prospects, waitlist entries and deleted members don't get the email.
+- Unsubscribed members are counted in the number, but the email isn't sent to them.
+- The **Selected Members** picker hides while it's on.
+- Only one of the three toggles can be on. Turning one on turns the other two off.
+- This is for email only. [Text Campaigns](text-campaigns.md) don't have this option.
 
 #### **Selected Members**
 Choose which members receive the email. Click **Select All** to include everyone in the selected membership level(s).
@@ -100,3 +111,5 @@ If you're cancelling the session, you don't need a campaign: the **Cancel this s
 For campaigns that haven't been sent yet, click **Edit Draft** to open a dedicated editor where you can refine the email content, adjust the recipient list, and update the scheduled send time.
 
 If the campaign was set to **Send to all inactive members**, Edit Draft keeps those inactive members, and the recipient search there looks for inactive members.
+
+If the campaign was set to **Send to all members (active and inactive)**, Edit Draft keeps both active and inactive members, and the **Recipients** search finds both.
