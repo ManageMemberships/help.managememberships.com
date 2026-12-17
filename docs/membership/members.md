@@ -33,7 +33,7 @@ The member overview provides at-a-glance insights into your membership base:
 | 💵 **Cash Member** | "Yes" for manually managed (non-subscription) members — can be toggled from the badge on the member details page | ✅ Visible |
 | 📧 **Email** | Member's email address | Hidden |
 | 🏷️ **Membership** | Current membership level name | ✅ Visible |
-| 📈 **Subscription Status** | Active, Expired, Paused, Failed, Cash, etc. | ✅ Visible |
+| 📈 **Subscription Status** | Active, Expired, Paused, Failed, Cash, Awaiting Payment, etc. | ✅ Visible |
 | ⚡ **Account Active** | Toggle for account activation status | ✅ Visible |
 | ✍️ **Signed All** | Boolean showing if all agreements are complete | ✅ Visible |
 | 📅 **Renewal Date** | Next billing date or last successful payment date | ✅ Visible |
@@ -758,6 +758,7 @@ Streamlined cash transaction recording:
 - **Balance Updates** - Immediate account credit application
 - **Every 2 weeks levels** - Each 2-week period covers 14 days, and the number you enter in **Number of 2-week periods** sets how long the payment covers
 - **Members on a schedule** - Collect Cash is blocked for them; use **Record Payment** on their invoice instead. See [Scheduled Cash Invoices](#scheduled-cash-invoices)
+- **First payment** - For a member who hasn't paid yet (for example a walk-in who signed the kiosk waiver and pays at the front desk), the amount includes the level's signup fee. See [Paying at the front desk](../kiosk.md#paying-at-the-front-desk)
 
 ### 📥 Export CSV
 Download member contact info as a spreadsheet.

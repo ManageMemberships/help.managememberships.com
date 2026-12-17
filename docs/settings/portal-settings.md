@@ -354,10 +354,19 @@ When enabled, members must upload a photo at registration.
 Select the membership level given to new accounts created from the kiosk waiver sign-up (`/kiosk/waiver`). These people still sign the level's agreements.
 
 - **Free level:** no charge.
-- **Paid level that doesn't renew** (**Is Recurring** off): the walk-in pays by card at the kiosk. They pay the level's price plus any signup fee. This needs Stripe card payments set up for your gym. If they aren't, you'll see a warning when you save.
+- **Paid level that doesn't renew** (**Is Recurring** off): the walk-in pays the level's price plus any signup fee, by card at the kiosk or at the front desk. See **Collect payment at kiosk waiver** below.
 - **Recurring level** (monthly etc.): no charge at the kiosk.
 
 See [Kiosk Waiver Signup](../kiosk.md#kiosk-waiver-signup) for how a paid signup works and how to set it up.
+
+### Collect payment at kiosk waiver
+
+On by default. Decides where a walk-in pays when the **Kiosk Waiver Membership Level** is paid and doesn't renew. Free and recurring levels, and returning members, are never charged at the kiosk.
+
+- **On:** the walk-in pays by card at the kiosk. This needs Stripe card payments set up for your gym. If they aren't, you'll see the warning **Kiosk waiver can't take payments yet** when you save.
+- **Off:** the walk-in only signs the waiver and is asked to pay at the front desk. This works without Stripe. Their membership shows **Awaiting Payment** and they can't check in until you record the payment in **Collect Cash**.
+
+See [Paying at the front desk](../kiosk.md#paying-at-the-front-desk) for what staff do.
 
 ### Require Email Verification
 

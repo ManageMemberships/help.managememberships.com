@@ -60,6 +60,7 @@ A few things to know:
 - **It's recorded.** An overridden check-in is stamped with the reason it was overridden (`subscription_override`, `waiver_override`, or both), so it stays distinguishable from a normal check-in.
 - **It's scoped to that member.** The override only applies to the member who was blocked, and it resets as soon as a new search is started or the panel is dismissed — it never carries over to the next person at the kiosk.
 - **When to use it** — the front desk knows something the system doesn't yet: the member just paid cash, their renewal is being processed, or they'll sign the waiver after class. Use it as a bridge, then fix the underlying issue (record the payment, activate the subscription, or have them sign) so they aren't blocked again tomorrow.
+- **Not for members who haven't made their first payment.** A walk-in who signed up to pay at the front desk (see [Kiosk Waiver Signup](#kiosk-waiver-signup)) sees *"Please pay at the front desk before checking in."* and no **Check In Anyway** button. Take their payment and record it in **Collect Cash** instead.
 
 ---
 
@@ -93,13 +94,14 @@ When a class is shown:
 | `Member does not have valid subscription` | Your membership may be inactive or expired. Staff can tap **Check In Anyway** to override. |
 | `Membership is paused until [date]` | Your membership is paused and resumes on that date (or just `Membership is paused` if no resume date is set). Staff can tap **Check In Anyway** to override. |
 | `You have agreements to sign`   | You need to sign documents before check-in. Staff can tap **Check In Anyway** to override. |
+| `Please pay at the front desk before checking in.` | You signed up but haven't paid yet. Staff take the payment and record it in **Collect Cash**. **Check In Anyway** isn't offered. |
 | `You are now checked in`        | Success! You’re marked present for your class.                      |
 
 ---
 
 ## Kiosk Waiver Signup
 
-Walk-ins without an account can sign up and sign your waiver on the kiosk waiver page. It is always located at yourdomain.managememberships.com/kiosk/waiver. Their new account gets the level you pick under **Settings → Portal Settings → Member Requirements → Kiosk Waiver Membership Level**, and the page can take payment for that level.
+Walk-ins without an account can sign up and sign your waiver on the kiosk waiver page. It is always located at yourdomain.managememberships.com/kiosk/waiver. Their new account gets the level you pick under **Settings → Portal Settings → Member Requirements → Kiosk Waiver Membership Level**. For a paid level, the **Collect payment at kiosk waiver** setting decides whether walk-ins pay by card at the kiosk or at the front desk.
 
 ### What the walk-in pays
 
@@ -108,13 +110,22 @@ It depends on the level you picked:
 | Level | At the kiosk |
 |-------|--------------|
 | **Free** | No charge. The walk-in just signs up and signs the waiver. |
-| **Paid, doesn't renew** (**Is Recurring** off), for example a $25 "Drop-in" level with **Expiration Days** set to 1 | The walk-in pays by card. The charge is the level's price plus any **Signup Fee**. |
+| **Paid, doesn't renew** (**Is Recurring** off), for example a $25 "Drop-in" level with **Expiration Days** set to 1 | The walk-in pays the level's price plus any **Signup Fee**: by card at the kiosk, or at the front desk if you turned **Collect payment at kiosk waiver** off. |
 | **Recurring** (monthly etc.) | No charge at the kiosk. The walk-in signs up and signs the waiver. |
 
 - **Family or minor members** added on the form don't change the price.
-- **Returning members** who enter their email just re-sign their waiver. They are never charged.
+- **Returning members** who enter their email just re-sign their waiver. They are never charged at the kiosk.
+
+### Collect payment at kiosk waiver
+
+This setting is under **Settings → Portal Settings → Member Requirements**, below **Kiosk Waiver Membership Level**. It's on by default. It only matters when your kiosk waiver level is paid and doesn't renew. Free and recurring levels, and returning members, are never charged at the kiosk either way.
+
+- **On:** the walk-in signs the waiver and pays by card at the kiosk. This needs Stripe card payments set up. See [How a paid signup works](#how-a-paid-signup-works).
+- **Off:** there's no card step. The walk-in signs the waiver and pays at the front desk. This works without Stripe. See [Paying at the front desk](#paying-at-the-front-desk).
 
 ### How a paid signup works
+
+This is how it works with **Collect payment at kiosk waiver** on.
 
 1. The walk-in fills in their details and signs the waiver.
 2. They enter their card in the **Secure Payment** box, which shows the level and the amount.
@@ -132,9 +143,33 @@ After a paid signup:
 - If the level has **Number of check-ins / class credits** set, they get those check-ins.
 - The payment shows on the member's **Financial** tab under **Transaction History**, and in the [Financial Transactions](./reports/financial.md) report. To refund it, click **Refund Full** next to the payment on the member's **Financial** tab.
 
+### Paying at the front desk
+
+This is how it works with **Collect payment at kiosk waiver** off.
+
+1. The walk-in fills in their details and signs the waiver. The form says *"You'll pay $X for [level] at the front desk after you sign up."*
+2. They tap **Complete Signup**. Their account is created.
+3. They see *"Please pay $X at the front desk."* The amount is the level's price plus any **Signup Fee**.
+
+You get the usual signup email, and it says *"Not paid yet: $X due at the front desk."*
+
+**What staff do:** take the payment, then record it in **Collect Cash** (the **Collect Cash** button on the **Members** page). Pick the walk-in under **Cash Member**. **Amount Collected** and **New Expiration** are filled in for you, and the amount includes the signup fee. Click **Collect**. That's what starts their membership. A 1-day pass ends at the end of the day they pay.
+
+**Until they pay:**
+
+- The **Status** column on the **Members** page shows *awaiting payment*.
+- They can't check in. The kiosk shows *"Please pay at the front desk before checking in."*, and **Check In Anyway** isn't offered for them.
+- If they sign the waiver again, they're reminded to pay. They aren't charged.
+
+:::warning
+If you charge their card with **Use Terminal** and then record the same payment in **Collect Cash**, the [Financial Transactions](./reports/financial.md) report lists it twice: once as the terminal payment and once as the cash payment. Keep that in mind when you add up the report.
+:::
+
+**Good to know:** a returning drop-in who paid before isn't asked to pay at the kiosk. They just re-sign. Take their payment and record it in **Collect Cash**, and check **New Expiration** before you click **Collect**: it suggests one billing period, not the level's **Expiration Days**.
+
 ### Card payments must be set up
 
-Taking payment at the kiosk needs Stripe card payments set up for your gym. If they aren't:
+Taking payment at the kiosk needs Stripe card payments set up for your gym. This only applies with **Collect payment at kiosk waiver** on. If card payments aren't set up:
 
 - The kiosk waiver form still shows, with a notice. New walk-ins are asked to see the front desk. Returning members can still re-sign their waiver.
 - When you save a paid level in **Portal Settings**, you see the warning **Kiosk waiver can't take payments yet**.
@@ -142,8 +177,8 @@ Taking payment at the kiosk needs Stripe card payments set up for your gym. If t
 ### How to set it up
 
 1. Go to **Members → Membership Levels** and create the level walk-ins pay for. For example: name it "Drop-in", set **Price** to $25, turn **Is Recurring** off and set **Expiration Days** to 1. See [Membership Levels](./membership/membership-levels.md).
-2. Go to **Settings → Portal Settings → Member Requirements**. Pick the level as the **Kiosk Waiver Membership Level** and click **Save Settings**.
-3. Open yourdomain.managememberships.com/kiosk/waiver and do a test signup with your own card. Check that the receipt email arrives and that the payment shows under **Transaction History** on the new member's **Financial** tab. When you're done, refund it there with **Refund Full**.
+2. Go to **Settings → Portal Settings → Member Requirements**. Pick the level as the **Kiosk Waiver Membership Level**. Leave **Collect payment at kiosk waiver** on to take cards at the kiosk, or turn it off to take payment at the front desk. Click **Save Settings**.
+3. With the setting on, open yourdomain.managememberships.com/kiosk/waiver and do a test signup with your own card. Check that the receipt email arrives and that the payment shows under **Transaction History** on the new member's **Financial** tab. When you're done, refund it there with **Refund Full**.
 
 :::tip
 On the kiosk device, turn off the browser's "save card" / autofill payment option, so one walk-in's card isn't offered to the next.
