@@ -357,6 +357,14 @@ Select the membership level given to new accounts created from the kiosk waiver 
 - **Paid level that doesn't renew** (**Is Recurring** off): the walk-in pays by card at the kiosk. They pay the level's price plus any signup fee. This needs Stripe card payments set up for your gym. If they aren't, you'll see a warning when you save.
 - **Recurring level** (monthly etc.): no charge at the kiosk.
 
+### Additional Kiosk Waiver Levels
+
+Optional. Add levels here and walk-ins pick between them (and the level above) on `/kiosk/waiver`, for example a free Drop-in or a paid 10 for 10. Each level charges by its own price. Leave it empty to offer only the level above.
+
+### Collect payment at kiosk waiver
+
+On by default. When on, a paid level that doesn't renew is paid by card at the kiosk. When off, walk-ins only sign the waiver and pay at the front desk; they stay unpaid, with no access, until you take the payment with **Collect Cash**.
+
 See [Kiosk Waiver Signup](../kiosk.md#kiosk-waiver-signup) for how a paid signup works and how to set it up.
 
 ### Require Email Verification
