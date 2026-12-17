@@ -357,7 +357,9 @@ Select the membership level given to new accounts created from the kiosk waiver 
 - **Paid level that doesn't renew** (**Is Recurring** off): the walk-in pays the level's price plus any signup fee, by card at the kiosk or at the front desk. See **Collect payment at kiosk waiver** below.
 - **Recurring level** (monthly etc.): no charge at the kiosk.
 
-See [Kiosk Waiver Signup](../kiosk.md#kiosk-waiver-signup) for how a paid signup works and how to set it up.
+### Additional Kiosk Waiver Levels
+
+Optional. Add levels here and walk-ins pick between them (and the level above) on `/kiosk/waiver`, for example a free Drop-in or a paid 10 for 10. Each level charges by its own price. Leave it empty to offer only the level above.
 
 ### Collect payment at kiosk waiver
 
