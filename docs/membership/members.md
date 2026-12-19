@@ -80,14 +80,16 @@ After you tick members, **Merge Accounts** shows as a button and the other actio
 
 | Action | Description | Use Case |
 |--------|-------------|----------|
-| 🔀 **Merge Accounts** | Combine duplicate accounts into one, or link them as parent/child | Duplicate sign-ups, families |
+| 🔀 **Merge Accounts** | Combine duplicate accounts into one, or link them as parent and child. See [Merging Duplicate Member Accounts](#merge-accounts) | One person with two accounts, or a family |
 | 📥 **Export Contact Info (CSV)** | Download contact details for the selected members | Mailing lists, class rosters, offline outreach |
 | ✅ **Mark as Active** | Switch the selected accounts back on | Bulk account restoration |
 | 🚫 **Mark as Inactive** | Switch the selected accounts off (billing is not stopped) | Members who should no longer have access |
-| 🎯 **Add to CRM Pipeline** | Add the selected members to a CRM pipeline with the status you pick; anyone already in the CRM is skipped | Follow-up and win-back outreach |
-| ♻️ **Restore Members** | Bring back members you deleted. Find them with the **Member Status** filter set to **Deleted Only** | Undoing a delete |
-| 🗑️ **Delete Members** | Remove the selected members from the member list; members with an active subscription are skipped | Old or test accounts |
-| ⛔ **Permanently Delete Members** | Erase members you've already deleted, and all their data, for good. Can't be undone; members with an active subscription or financial transactions are skipped | Data you no longer want to keep |
+| 🎯 **Add to CRM Pipeline** | Add the selected members to a CRM pipeline, in the status you pick. Members already in the CRM are skipped | Follow-up and win-back lists |
+| ♻️ **Restore Members** | Bring back members you deleted. Members are skipped if you've reached your plan's member limit. Find them with the **Member Status** filter set to **Deleted Only** | Undoing a delete |
+| 🗑️ **Delete Members** | Remove the selected members from the member list. Members with an active subscription are skipped | Old or test accounts |
+| ⛔ **Permanently Delete Members** | Erase members you've already deleted, and all their data, for good. Can't be undone. Members with an active subscription or any payments are skipped | Data you no longer want to keep |
+
+All bulk actions need the *Manage Memberships* permission. **Restore Members** and **Permanently Delete Members** only work on deleted members: to see them, set the **Member Status** filter to **Deleted Only**.
 
 :::tip Voiding pending invoices when marking members inactive
 If any of the selected members have pending invoices, **Mark as Inactive** (under **More actions**) will also ask whether you want to void them. If you don't, the system keeps trying to collect on those invoices even though the members are now inactive. A partially paid invoice is never voided by this option, and it only appears for staff with the *Manage Memberships* permission.
@@ -98,6 +100,90 @@ The confirmation reads *"Members with an active subscription will keep being cha
 :::
 
 ![Bulk Actions Menu](/img/bulk1.png)
+
+---
+
+## 🔀 Merging Duplicate Member Accounts {#merge-accounts}
+
+Sometimes one person ends up with two accounts. For example, they signed up online with one email, and you added them at the front desk with another. **Merge Accounts** moves most of their data into one account. A few things stay behind: see [What Doesn't Move](#what-doesnt-move).
+
+You can also use it to link family members as parent and child.
+
+### Full Merge or Link as Parent/Child?
+
+| Choice | What it does | Use it when |
+|---|---|---|
+| **Full Merge** | Moves most data into the account you keep, then deletes the other accounts. Some items stay behind (see [What Doesn't Move](#what-doesnt-move)) | One person has two or more accounts |
+| **Link as Parent/Child** | Keeps every account and its data. The other accounts become sub-accounts of the one you pick | A family, like a parent and their kids |
+
+**Link as Parent/Child** is selected when the window opens. To combine accounts, choose **Full Merge**.
+
+### How to Merge
+
+1. Go to **Members** > **Members**.
+2. Tick the box next to each account you want to merge. The bulk action buttons only appear once you tick a box. On a phone, swipe the button row sideways to see them all.
+3. Click **Merge Accounts**.
+4. Under **How would you like to combine these accounts?**, choose **Full Merge**.
+5. Under **Select account to keep**, pick the account to keep. The one with the most recent successful payment is marked **✓ RECOMMENDED** and is already picked for you.
+6. Read the warning, then click **Confirm**.
+
+When it's done, you'll see **Accounts Merged Successfully**.
+
+:::warning A Full Merge can't be undone
+The window says *"This action cannot be undone."* The other accounts are deleted. You can still find them with the **Member Status** filter set to **Deleted Only**, but their data has already moved. Restoring one won't move anything back.
+:::
+
+### What Moves to the Account You Keep
+
+- Payments and payment history
+- Subscriptions and invoices
+- Check-ins and door history
+- Class bookings, event sign-ups and resource bookings
+- Class feedback
+- Signed waivers and agreements
+- Notes, emails and texts. A note is also added that says which account was merged in.
+- Check-in credits and points
+- Account credit
+- Discounts. If the account you keep already has the same discount on the whole account, it isn't added twice.
+- Sub-accounts. They're linked to the account you keep.
+- CRM records
+- Custom field answers, when the account you keep hasn't filled in that field
+- For staff: shifts, time clock entries and availability
+- Saved cards. Most cards move. If a card can't move, the success message says so, and you can add the card again on the account you keep.
+
+### What Doesn't Move
+
+- Package bookings
+- Class waitlist spots
+- Gift cards
+- Achievements and certificates
+- Requests to re-sign an updated agreement
+- Bundle members
+- The other account's name, email, phone and membership level
+
+If any of these matter, sort them out before you merge. For example, add the bundle members again on the account you keep.
+
+### If the Merge Is Stopped
+
+Sometimes a Full Merge is stopped to protect a member's billing. You'll see **Merge Failed** with the reason and what to do. Nothing is changed.
+
+| The message says | What to do |
+|---|---|
+| Two accounts *both have an active Stripe subscription* | Cancel the subscription the message names, choosing **End immediately (today)**, then merge again. See [Cancelling a Subscription](#-cancelling-a-subscription). |
+| *Choose [name] as the account to keep* | Merge again and pick that account under **Select account to keep**. |
+| *Contact support for help* | These accounts can't be merged as they are. Contact support. |
+
+For any other reason, follow the steps in the message.
+
+:::tip Ask Janus
+[Janus](../janus.md) can walk you through these steps. It can't merge accounts for you, and it can't set up a merge for you to approve.
+:::
+
+### 🎥 Walkthrough
+
+<div style={{position: "relative", paddingBottom: "calc(66.66666666666666% + 27px)", height: 0, width: "100%"}}>
+  <iframe src="https://demo.managememberships.com/demo/cmkh4ribx17xj1363audq7jrn" loading="lazy" title="Merge Multiple Member Accounts in Memberships" allow="clipboard-write" frameBorder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowFullScreen style={{position: "absolute", top: 0, left: 0, width: "100%", height: "100%"}} />
+</div>
 
 ---
 
