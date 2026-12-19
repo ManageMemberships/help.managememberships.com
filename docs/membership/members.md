@@ -103,7 +103,7 @@ The confirmation reads *"Members with an active subscription will keep being cha
 
 ## 🔀 Merging Duplicate Member Accounts {#merge-accounts}
 
-Sometimes one person ends up with two accounts. For example, they signed up online with one email, and you added them at the front desk with another. **Merge Accounts** puts everything into one account.
+Sometimes one person ends up with two accounts. For example, they signed up online with one email, and you added them at the front desk with another. **Merge Accounts** moves most of their data into one account. A few things stay behind: see [What Doesn't Move](#what-doesnt-move).
 
 You can also use it to link family members as parent and child.
 
@@ -111,7 +111,7 @@ You can also use it to link family members as parent and child.
 
 | Choice | What it does | Use it when |
 |---|---|---|
-| **Full Merge** | Moves everything into the account you keep, then deletes the other accounts | One person has two or more accounts |
+| **Full Merge** | Moves most data into the account you keep, then deletes the other accounts. Some items stay behind (see [What Doesn't Move](#what-doesnt-move)) | One person has two or more accounts |
 | **Link as Parent/Child** | Keeps every account and its data. The other accounts become sub-accounts of the one you pick | A family, like a parent and their kids |
 
 **Link as Parent/Child** is selected when the window opens. To combine accounts, choose **Full Merge**.
