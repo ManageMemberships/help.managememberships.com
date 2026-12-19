@@ -50,6 +50,10 @@ Sub-accounts are child accounts **with their own login**. They have their own em
 - Can link an existing user or create a new one
 - Each sub-account has its own class bookings, check-ins, and history
 
+:::tip Linking several members at once
+To link members who already have their own accounts, you can also use **Merge Accounts** from the members list and choose **Link as Parent/Child**. Each account keeps its own data. See [Merging Duplicate Member Accounts](members.md#merge-accounts).
+:::
+
 ---
 
 ## Letting a Parent Check In a Sub-Account From the App
