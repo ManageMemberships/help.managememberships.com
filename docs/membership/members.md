@@ -76,25 +76,27 @@ Use combination filters to create targeted member lists. For example: "Payment F
 
 ### Available Bulk Operations
 
+After you tick members, **Merge Accounts** shows as a button and the other actions are under **More actions**, with the two delete actions last, in red.
+
 | Action | Description | Use Case |
 |--------|-------------|----------|
-| 📥 **Export Contact Info (CSV)** | Download contact details for the selected members | Mailing lists, class rosters, offline outreach |
-| 🚫 **Mark as Inactive** | Switch the selected accounts off (billing is not stopped) | Members who should no longer have access |
-| ✅ **Mark as Active** | Switch the selected accounts back on | Bulk account restoration |
-| 🗑️ **Delete Members** | Delete the selected members. Members with an active subscription are skipped | Old or test accounts |
-| ♻️ **Restore Members** | Bring back deleted members. Members are skipped if you've reached your plan's member limit | Undoing a delete |
-| ⛔ **Permanently Delete Members** | Remove deleted members for good. Members with an active subscription or any payments are skipped. This can't be undone | Clearing out test accounts |
 | 🔀 **Merge Accounts** | Combine duplicate accounts into one, or link them as parent and child. See [Merging Duplicate Member Accounts](#merge-accounts) | One person with two accounts, or a family |
-| 📇 **Add to CRM Pipeline** | Add the selected members to a CRM pipeline, in the status you pick. Members already in the CRM are skipped | Follow-up and win-back lists |
+| 📥 **Export Contact Info (CSV)** | Download contact details for the selected members | Mailing lists, class rosters, offline outreach |
+| ✅ **Mark as Active** | Switch the selected accounts back on | Bulk account restoration |
+| 🚫 **Mark as Inactive** | Switch the selected accounts off (billing is not stopped) | Members who should no longer have access |
+| 🎯 **Add to CRM Pipeline** | Add the selected members to a CRM pipeline, in the status you pick. Members already in the CRM are skipped | Follow-up and win-back lists |
+| ♻️ **Restore Members** | Bring back members you deleted. Members are skipped if you've reached your plan's member limit. Find them with the **Member Status** filter set to **Deleted Only** | Undoing a delete |
+| 🗑️ **Delete Members** | Remove the selected members from the member list. Members with an active subscription are skipped | Old or test accounts |
+| ⛔ **Permanently Delete Members** | Erase members you've already deleted, and all their data, for good. Can't be undone. Members with an active subscription or any payments are skipped | Data you no longer want to keep |
 
 All bulk actions need the *Manage Memberships* permission. **Restore Members** and **Permanently Delete Members** only work on deleted members: to see them, set the **Member Status** filter to **Deleted Only**.
 
 :::tip Voiding pending invoices when marking members inactive
-If any of the selected members have pending invoices, **Mark as Inactive** will also ask whether you want to void them. If you don't, the system keeps trying to collect on those invoices even though the members are now inactive. A partially paid invoice is never voided by this option, and it only appears for staff with the *Manage Memberships* permission.
+If any of the selected members have pending invoices, **Mark as Inactive** (under **More actions**) will also ask whether you want to void them. If you don't, the system keeps trying to collect on those invoices even though the members are now inactive. A partially paid invoice is never voided by this option, and it only appears for staff with the *Manage Memberships* permission.
 :::
 
 :::info Marking members inactive does not stop billing
-The confirmation reads *"Members with an active subscription will keep being charged: marking them inactive doesn't stop it. To stop charges, pause or cancel the subscription on each member's Subscriptions tab."* The void option is the checkbox **Also void pending invoices for these members**. In the members list, with several members selected, **Mark as Active** asks you to confirm; the **Active** toggle on a single member's page does not. Neither action sends an email to the member.
+The confirmation reads *"Members with an active subscription will keep being charged: marking them inactive doesn't stop it. To stop charges, pause or cancel the subscription on each member's Subscriptions tab."* The void option is the checkbox **Also void pending invoices for these members**. In the members list, with several members selected, **Mark as Active** (under **More actions**) asks you to confirm; the **Active** toggle on a single member's page does not. Neither action sends an email to the member.
 :::
 
 ![Bulk Actions Menu](/img/bulk1.png)
@@ -201,7 +203,7 @@ Access the full member management interface with organized sections:
 #### ⚡ Active / Inactive Toggle
 At the top of the member details page, the **Active** toggle switches the member's account on or off. You need the *Manage Memberships* permission (owners and managers always have it).
 
-- **Turning a member Active** — takes effect immediately and sends no email to the member. In the members list, with several members selected, **Mark as Active** asks you to confirm; the **Active** toggle on a single member's page does not.
+- **Turning a member Active** — takes effect immediately and sends no email to the member. In the members list, with several members selected, **Mark as Active** (under **More actions**) asks you to confirm; the **Active** toggle on a single member's page does not.
 - **Turning a member Inactive** — a dialog titled *Mark [member name] inactive?* opens:
   - If the member has pending invoices, it says how many and warns that the system keeps trying to collect payment even though the member is inactive. Choose **Mark Inactive & Void Invoices** or **Mark Inactive, Keep Invoices**.
   - If there are no pending invoices, the only choice is **Mark Inactive**.
@@ -852,7 +854,7 @@ Streamlined cash transaction recording:
 ### 📥 Export CSV
 Download member contact info as a spreadsheet.
 
-**Export CSV** in the header exports **every member matching your current search and filters** — so filter the list first, then export. To export only specific people instead, tick their checkboxes and use the **Export Contact Info (CSV)** bulk action.
+**Export CSV** in the header exports **every member matching your current search and filters** — so filter the list first, then export. To export only specific people instead, tick their checkboxes and choose **More actions → Export Contact Info (CSV)**.
 
 Either way you get a file named `members-YYYY-MM-DD.csv` containing:
 
