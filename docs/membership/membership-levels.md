@@ -129,6 +129,7 @@ Most levels only need a name, price, signup fee, billing interval, agreements an
 #### **Public Link**
 - If editing an existing membership, this will show the **registration link** users can use to sign up for it.
 - Next to it are **Copy**, **Shorten** and **QR code** buttons. See [Copy, Shorten and QR code](../communication/url-shortener.md#copy-shorten-and-qr-code-next-to-your-links).
+- Sending this link is the recommended way to add a new member. See [How to add a new member](./add-a-member.md).
 
 ---
 
