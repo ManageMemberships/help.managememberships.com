@@ -85,7 +85,7 @@ For example, when someone truly pays in cash, gets a free (comped) membership, o
 
 ### What a member added by hand misses
 
-- **No card on file and no automatic billing.** Staff take each payment with **Collect Cash**.
+- **No card on file and no automatic billing** to start with. To add a card, see [A card member, added by hand](#a-card-member-added-by-hand). Staff take each payment with **Collect Cash**, except for a member on a cash invoice schedule: use **Record Payment** on their invoice instead. See [Scheduled Cash Invoices](./members.md#scheduled-cash-invoices).
 - **No welcome email.**
 - **Staff type the password**, and nothing sends it to the member.
 - **No signed waiver.** The door refuses them until they log in and sign it, or sign it on the [kiosk waiver page](../kiosk.md#kiosk-waiver-signup).
