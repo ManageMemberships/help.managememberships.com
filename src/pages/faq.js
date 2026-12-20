@@ -49,6 +49,15 @@ export default function Home() {
         <FaqItem question="What’s the difference between a sub-account and a bundle account?">
           Sub-accounts have their own login and can register for classes independently. Bundle accounts are managed under the main profile — ideal for minors or shared emails — and don’t have separate logins.
         </FaqItem>
+        <FaqItem question="Why does the login page ask me to tick “I’m not a robot”?">
+          After a wrong password, the login page may ask you to tick “I’m not a robot” before your next try. This is a normal security check that helps protect accounts from automated login attempts.
+          <ol>
+            <li>Tick the “I’m not a robot” box</li>
+            <li>Enter your password again</li>
+            <li>Click 'Log in' as usual</li>
+          </ol>
+          If you’re not sure of your password, click 'Forgot your password?' instead. On a phone, the box is a smaller, square version, and the steps are the same. Logging in on the mobile app or in ManageRegister isn’t affected.
+        </FaqItem>
         <h2>Billing</h2>
         <FaqItem question="When are my members charged?">
           Members are charged immediately upon signup (if they choose a paid membership) and then on the same day each month thereafter. For example, if a member signs up on the 15th of the month, they will be charged on the 15th of each subsequent month.
