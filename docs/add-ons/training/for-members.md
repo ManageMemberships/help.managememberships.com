@@ -149,6 +149,69 @@ On the **Body weight** card, enter your **Weight today** and tap **Save**. If yo
 
 ---
 
+## Plate Calculator
+
+If your gym uses it, the plate calculator shows which plates to put on each side of the bar.
+
+1. Tap **Plate calculator** at the top of My Training.
+2. Type your **Target weight**, and tap **lb** or **kg** next to it.
+3. Choose your **Bar**. The standard bars are 45 lb, 35 lb, 20 kg and 15 kg.
+4. Under **Plates**, tap **lb**, **kg** or **Mixed**.
+
+![The plate calculator: 225 lb with a 45 lb bar is 45 + 45 lb on each side, Exact, with a picture of the loaded bar](/img/training/members-plate-calculator.png)
+
+The answer updates as you type.
+
+### Reading the answer
+
+- **On each side:** the plates for one side of the bar, heaviest first. Put the same plates on the other side. For example, 225 lb with a 45 lb bar is *45 + 45 lb* on each side. Four or more of the same plate are shortened. For example, *5 × 45 lb* means five 45 lb plates on each side. If you need no plates, it says **Just the bar**.
+- **Exact**, or how far over or under your target it is, for example *2.5 lb under your target*.
+- A picture of the loaded bar.
+- **Total:** the weight on the bar, bar included, in lb and in kg.
+- **Set of plates needed:** every plate you need for both sides together. For 225 lb with a 45 lb bar, that's *4 × 45 lb*.
+
+### Why it isn't always exact
+
+Plates only come in certain sizes, so not every weight can be made. The calculator shows the closest weight your gym's plates can make, over or under. If two weights are just as close, it shows the lighter one.
+
+### Mixed plates
+
+**Mixed** uses lb and kg plates together to get closer to your target. It mostly uses plates in your target's unit, and adds up to 2 plates of the other unit on each side.
+
+### Your own bars
+
+If you use a bar that isn't listed, add it:
+
+1. Tap **Add a bar** next to **Bar**.
+2. Enter a **Name** and the bar's **Weight**, and tap **lb** or **kg**.
+3. Tap **Save bar**.
+
+The new bar is chosen straight away. A name can be up to 40 characters. A bar can weigh up to 100 kg or 220 lb. You can save up to 10 bars. To change or remove one, tap **Edit** or **Delete** in the **Your bars** card.
+
+The calculator remembers the last bar you used and your last **lb**, **kg** or **Mixed** choice. If you delete the bar you used last, it goes back to the standard bar for your unit.
+
+### The Plates button
+
+While you log a workout, barbell exercises have a **Plates** button next to the **lb** and **kg** switch.
+
+1. Type the set's weight. You don't need to save first.
+2. Tap **Plates**.
+
+![The Plates box for a back squat, opened with the set's 225 lb: 45 + 45 lb on each side](/img/training/members-plates-dialog.png)
+
+The Plates box opens with the weight of the set you were last in. If that set has no weight, it uses the first unsaved set that has one. If there isn't one, type the weight yourself. It uses the exercise's lb or kg. You can change the bar and plates there. To add, edit or delete bars, use the plate calculator page.
+
+The Plates box never changes your workout. It doesn't save, change or clear anything, and weights you haven't saved are still there when you close it. Close it with **✕**, or press Esc on a keyboard.
+
+### Good to know
+
+- The total includes the bar, but not collars.
+- It assumes your gym has enough of each plate.
+- It needs an internet connection.
+- The **Plates** button only shows on barbell exercises. If one is missing it, ask your coach to tag that exercise **Barbell and plates**.
+
+---
+
 ## My Progress
 
 Tap **My progress** at the top of the page. It has these tabs:
