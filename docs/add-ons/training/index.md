@@ -77,7 +77,7 @@ Go to **Add-ons → Training**. The tabs are:
 | **Needs attention** | Clients who need following up, with a count. Same article. |
 | **Flags** | Sets that clearly beat their plan, so a training max may be out of date, with a count. See [Performance Flags and Flag Rules](performance-flags.md). |
 | **Exercises** | Your exercise library and demo videos. See [Exercise Library and Demo Videos](exercises.md). |
-| **Settings** | Weight ranges, readiness check-in, Needs attention, flag rules, lifts and equipment. See [Training Settings](#training-settings) below. |
+| **Settings** | Weight ranges, readiness check-in, Needs attention, flag rules, lifts, equipment and the plate calculator. See [Training Settings](#training-settings) below. |
 
 ![The Training tabs: Programs, Clients, Recent workouts with a red dot, Needs attention 5, Flags 3, Exercises and Settings](/img/training/index-training-tabs.png)
 
@@ -105,8 +105,9 @@ Click the **Settings** tab. Every coach can see it, but **only the gym's owner o
 | **Flag rules** | Which saved sets raise a flag on the Flags tab | [Performance Flags and Flag Rules](performance-flags.md#flag-rules) |
 | **Lifts** | The lifts that program rows and training maxes are based on | [Training Maxes and Weight Ranges](training-maxes.md#lifts) |
 | **Equipment** | Your gym's own equipment items, and what athletes typed in Other | [Equipment Lists and Warnings](equipment.md#your-gyms-own-equipment) |
+| **Plate calculator** | Whether members can use the plate calculator, and which plates your gym has | [Below](#plate-calculator) |
 
-![The Training Settings page with its five cards](/img/training/index-settings.png)
+![The Training Settings page with its cards](/img/training/index-settings.png)
 
 ### Readiness check-in
 
@@ -124,6 +125,42 @@ Click **Save readiness**. Turning the check-in off or unticking a question delet
 
 Coaches see each workout's readiness score on **Recent workouts**, on the client's **Logs** tab, and as a trend on the client's **Progress** tab. A low score can also put a client on **Needs attention**.
 
+### Plate calculator
+
+The plate calculator shows members which plates go on each side of the bar for a weight. It's **off by default**. While it's off, members don't see it anywhere.
+
+To turn it on:
+
+1. On the **Settings** tab, find the **Plate calculator** card.
+2. Tick **Show the plate calculator to members**.
+3. Under **Tick the plates your gym has**, untick any sizes your gym doesn't have.
+4. Click **Save plate calculator**.
+
+![The Plate calculator card: Show the plate calculator to members on, with every lb and kg plate ticked](/img/training/index-plate-calculator-settings.png)
+
+Members now see a **Plate calculator** link on My Training, and a **Plates** button on barbell exercises. Members only see **Training** in their portal menu while they have a program. See [Plate Calculator](for-members.md#plate-calculator) for how members use it.
+
+| Setting | What it does | Default |
+|---|---|---|
+| **Show the plate calculator to members** | Turns the plate calculator on or off for your gym | Off |
+| **lb plates** | The lb sizes your gym has: 45, 35, 25, 10, 5 and 2.5 | All ticked |
+| **kg plates** | The kg sizes your gym has: 25, 20, 15, 10, 5, 2.5 and 1.25 | All ticked |
+
+To add another size, for example 7.5 lb:
+
+1. Type the weight in **Add a size**.
+2. Choose the **Unit**.
+3. Click **Add size**. The new size shows **Not saved**.
+4. Click **Save plate calculator**.
+
+A size can be above 0 and up to 100 lb or 50 kg, in steps of 0.25. You can have up to 12 sizes for each unit. You can **Remove** sizes you added. The standard sizes can't be removed, but you can untick them.
+
+Once it's saved as on, the card shows **Open the plate calculator**, so you can try it yourself.
+
+Trainers see the card only while the plate calculator is on, and they can't change it.
+
+The **Plates** button only shows on weight exercises tagged **Barbell and plates**. The default barbell exercises already have this tag. To tag your own exercises, see [Tagging Exercises](equipment.md#tagging-exercises).
+
 ---
 
 ## Related
@@ -132,4 +169,4 @@ Coaches see each workout's readiness score on **Recent workouts**, on the client
 - [Staff](../../settings/staff.md) for the **Trainer/Available for Classes** checkbox.
 - [Performance Flags and Flag Rules](performance-flags.md) for the Flags tab.
 - [Equipment Lists and Warnings](equipment.md) for clients' equipment and missing-equipment warnings.
-- [For Members: My Training and My Progress](for-members.md) to share with your members.
+- [For Members: My Training and My Progress](for-members.md) to share with your members, including the [plate calculator](for-members.md#plate-calculator).
