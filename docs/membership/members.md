@@ -10,6 +10,10 @@ This comprehensive member management system allows owners to handle all aspects 
 Use the search bar to quickly find members by name, email, or bundled member names. Apply filters to focus on specific member groups that need attention.
 :::
 
+:::tip Adding a new member?
+The recommended way is to let them sign themselves up with your sign-up link, so their card, password and waiver are all set up. See [How to add a new member](./add-a-member.md).
+:::
+
 ---
 
 ## 📊 Overview Dashboard
@@ -834,11 +838,10 @@ Some features are available only on paid plans. Upgrade to access full functiona
 :::
 
 ### 💵 Cash Member Registration
-For walk-in members or those preferring offline payment:
-- **Manual Entry** - Bypass online registration process
-- **Flexible Terms** - Custom membership durations
-- **Immediate Access** - Instant account activation
-- **Payment Tracking** - Record offline payments
+For someone who truly pays in cash or gets a comped membership. It isn't the recommended way to add a member: a member added by hand has no card on file, no automatic billing, no welcome email and no signed waiver. For most new members, send your sign-up link instead. See [How to add a new member](./add-a-member.md).
+- **Manual Entry** - Staff fill in the member's details, including their password
+- **Collected box** - **Check if you've collected the amount due** starts unticked. Tick it only if you've taken the money; left unticked, the member is created inactive
+- **Payment Tracking** - Record offline payments with **Collect Cash**
 - **Bill on a Schedule** - Optionally put the member on a schedule as you register them, so invoices and reminders go out automatically. See [Scheduled Cash Invoices](#scheduled-cash-invoices)
 
 ### 💰 Collect Cash Payments
