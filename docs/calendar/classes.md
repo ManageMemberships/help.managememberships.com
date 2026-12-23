@@ -17,7 +17,7 @@ The class table shows all classes currently available for your business.
 | **Name**       | The name of the class or session. |
 | **Price**      | Cost of a single registration. |
 | **Days**       | Days of the week this class is offered. |
-| **Is Active**  | Indicates whether this class is visible and open for registration. |
+| **Is Active**  | Shows whether **Class Active (open for registration)** is on for this class. |
 
 ---
 
@@ -37,7 +37,7 @@ Most classes only need a name, description, image, price and schedule, so **Basi
 | **Staff & Resources** | Available Trainers |
 | **Registration Requirements** | Required Agreements, Registration Questions |
 | **Membership Eligibility & Discounts** | Eligible Membership Levels, Membership Level Discounts |
-| **Notifications & Advanced Settings** | Notification Emails, Class Active, Hide from Public Calendar, Public View Link, Reminder Settings |
+| **Notifications & Advanced Settings** | Notification Emails, Class Active (open for registration), Hide from Public Calendar (link-only), Public View Link, Reminder Settings |
 | **Trello Integration**, **Class Credits**, **Pay Cash**, **ManageRegister POS** | Optional integrations and payment options |
 
 - When you **create** a class, every section except the three above starts collapsed.
@@ -252,11 +252,19 @@ Lets a member add one more class at a discount while booking this one. See [Add 
 #### **Notification Emails**
 - Comma-separated email addresses to notify when someone registers for this class.
 
-#### **Class Active**
-- Toggle whether this class is currently available for registration.
+#### **Class Active (open for registration)**
+- When it's **OFF**, members can't register online, not even with a direct link to the class.
+- The class is also removed from the public calendar, class widgets and the kiosk.
+- Turn it off to pause online registration, for example over a break. The class and its settings stay as they are.
 
-#### **Hide from Public Calendar**
-- Toggle this to remove the class from public schedules, but still allow manual or link-based registration.
+#### **Hide from Public Calendar (link-only)**
+- When it's **ON**, the class is left off the public calendar and class widgets.
+- While **Class Active** is ON, anyone with the class link can still register. Use this for a private or invite-only class.
+- See [Hiding a Class or Making It Private](#hiding-a-class).
+
+:::warning
+If **Hide from Public Calendar** is ON and **Class Active** is OFF, the editor shows a warning: **Online registration is closed for this class.** Members can't register online, not even with the link. To make the class link-only, turn **Class Active** back ON and keep **Hide from Public Calendar** ON.
+:::
 
 #### **Public View Link**
 - After saving, a direct link to this class's public registration page is displayed.
@@ -404,6 +412,35 @@ The additional class can currently be on a date before the main class.
 
 Click the **edit icon** to update any part of the class. Changes will reflect immediately for new registrations. Existing bookings are unaffected unless specifically changed elsewhere.
 
+Owners and managers can see who changed the class, and when, in [Edit History](#edit-history) at the bottom of the editor.
+
+---
+
+## Edit History {#edit-history}
+
+Wondering who changed your class, or when a class was switched off? Every change to a class's main settings is recorded.
+
+1. Go to **Calendar → Classes**.
+2. Click the **edit icon** on the class.
+3. Scroll to the bottom and open **Edit history**.
+
+It shows the last 10 changes, newest first. Each change shows:
+
+- the date and time, in your gym's timezone;
+- who made the change;
+- each setting that changed, with its old and new value, for example **Class Active: On → Off**.
+
+A new or duplicated class shows **Class created**.
+
+**Who can see it:** only owners and managers. Staff who can edit classes can still edit them, but they don't see the edit history.
+
+**What is recorded:** changes made in the class editor, in **Calendar View** (the button at the top of the Classes page), with **Duplicate** (the copy shows **Class created**), and when you move a session to a new date (the new date shows as a change to **Special Class Dates**). Saving a class without changing anything adds nothing.
+
+**What isn't recorded:** the description, promo codes, the one-time free code, add-ons, cancelled dates and trainer swaps.
+
+- History starts from the day this feature was released, so older changes don't show. A class with no changes since then says **No changes recorded yet. History starts from the day this feature was added.**
+- Changes made by our support team show as **ManageMemberships support**.
+
 ---
 
 ## Duplicating a Class
@@ -426,7 +463,74 @@ Click the **"Delete"** action from the class table to remove a class you no long
 - The class immediately disappears from the schedule, the member portal, and the class list.
 - If the class has **upcoming bookings**, the confirmation dialog will tell you how many. Deleting does **not** cancel or refund those bookings, so notify affected members before deleting.
 
-If you only want to temporarily stop registrations, uncheck **Is Active** instead of deleting.
+If you only want to stop online registration for a while, turn off **Class Active (open for registration)** instead of deleting. See [Hiding a Class or Making It Private](#hiding-a-class).
+
+---
+
+## Hiding a Class or Making It Private {#hiding-a-class}
+
+There are two switches in **Calendar → Classes → edit the class → Notifications & Advanced Settings**. They do different things:
+
+| You want to… | Class Active (open for registration) | Hide from Public Calendar (link-only) |
+|---|---|---|
+| Show the class and take registrations | ON | OFF |
+| Keep it off the calendar, but let people with the link register (a private class) | ON | ON |
+| Stop all online registration | OFF | either |
+
+### Making a link-only (private) class
+
+1. Go to **Calendar → Classes** and click the **edit icon** on the class.
+2. Open **Notifications & Advanced Settings**.
+3. Turn **Class Active (open for registration)** ON.
+4. Turn **Hide from Public Calendar (link-only)** ON.
+5. Save.
+6. Copy the class link from **Public View Link** and share it with the people you want to invite.
+
+The class won't show on your public calendar or class widgets, but anyone with the link can register.
+
+:::tip
+Don't turn **Class Active** off to hide a class. When it's off, online registration is closed, including through the link. If you turn on **Hide from Public Calendar** with **Class Active** off, the editor warns you: **Online registration is closed for this class.**
+:::
+
+---
+
+## Why a Class Isn't Available or Can't Be Booked {#class-not-available}
+
+Use this when a member says a class isn't showing, isn't available, or can't be booked, or the class page says **Class is not available on this date**.
+
+1. Log in to your gym as an owner, manager or staff member.
+2. Open the class date page: the class link for that date, or click the date on the class's page.
+3. Look for the yellow box that says **Staff note (only visible to you):**. It lists every reason that date can't be booked.
+
+Members and visitors never see the note. If several reasons apply, it shows all of them.
+
+| Reason in the note | What it means | How to fix it |
+|---|---|---|
+| **Class Active is OFF** | Online registration is closed for this class, including through a direct link. | Turn **Class Active (open for registration)** ON. To keep the class off the calendar, also leave **Hide from Public Calendar (link-only)** ON. |
+| **Not one of this class's days** | The date's weekday isn't in **Available Days**. A class with no Available Days only runs on its **Special Class Dates**. | Add the day to **Available Days**, or add the date under **Special Class Dates**. |
+| **Before Available From** or **after Available Until** | The date is outside the dates the class runs. | Change **Available From** or **Available Until**, or add the date under **Special Class Dates**. |
+| **Registration closed** | The class's **Registration Deadline** has passed for this date. The note says when registration closed. | Choose a shorter **Registration Deadline**. |
+| **Full** | Every seat is booked, for example "8 of 8 seats are booked". For classes with flexible time slots, no slot has a seat left. A slot also counts as full when no assigned trainer is free at that time. | Raise **Max Participants**. On a fixed-time class, members can join the [waitlist](#waitlist). Classes with flexible time slots don't have a waitlist, so check your trainers' availability instead. |
+| **Cancelled** | This date was cancelled, for example because the session was moved to another date or time, or cancelled automatically because too few people signed up. | Nothing to change in the class. Point members to another date. |
+| **Already passed** | The date is in the past. | Nothing to change. |
+
+A blue note that starts with **Link-only:** isn't an error. It tells you the class is hidden from the public calendar, and anyone with the link can still register while **Class Active** is ON.
+
+### Fixing it from the note
+
+- If you can edit classes, the note ends with an **Edit class** link that opens the class in the editor.
+- Staff who can't edit classes see **Ask an owner or manager to update the class.**
+- On the free plan, it says **Editing classes needs a paid plan. Upgrade the gym's plan to update the class.**
+- When the only reasons are full, cancelled or already passed, the **Ask an owner or manager** and paid plan lines aren't shown. People who can edit classes still get the **Edit class** link, for example to raise **Max Participants** on a full class.
+
+### On the class's page of dates
+
+The class's own page, which lists its upcoming dates, shows a staff note too:
+
+- When **Class Active** is OFF, it says **Class Active is OFF, so online registration is closed for all of these dates, including through a direct link.** The dates are still listed.
+- When the page says **No upcoming dates available for this class.**, the note says why, for example that all of its **Special Class Dates** have passed or that its **Available Until** date has passed.
+
+If a class isn't showing on your public calendar at all, check the two switches in [Hiding a Class or Making It Private](#hiding-a-class).
 
 ---
 
@@ -550,6 +654,6 @@ This limit is set per membership level. A separate gym-wide setting, **Max days 
 - For regular group classes, keep **Fixed Schedule Class** enabled.
 - For flexible appointments, define trainers and duration.
 - Always check which membership levels are eligible.
-- Hide inactive or seasonal classes using the **Class Active** toggle or **Hide from Public Calendar** option.
+- To stop online registration for a seasonal class, turn off **Class Active (open for registration)**. To keep a class off the calendar but bookable by link, leave **Class Active** ON and turn on **Hide from Public Calendar (link-only)**. See [Hiding a Class or Making It Private](#hiding-a-class).
 - Use **Special Class Dates** for irregular events like seminars or workshops.
 - Avoid setting the **same start and end date** unless you're also selecting a day in **Available Days** — this can prevent the class from showing on the calendar.
