@@ -524,6 +524,20 @@ The member is reminded before, on and after the due date, following the reminder
 
 Each reminder is sent once. To send one yourself while the invoice is unpaid, click **Send Reminder** on the invoice (**Remind** on smaller screens).
 
+#### Owner's Daily Email {#owners-daily-email}
+On days when any member is due a reminder, the gym owner gets one email listing them all, after the reminders go out. The subject is *Cash payment reminders — (your gym's name)*. Each line shows:
+- The member's name, linked to their page
+- The amount, the due date, and how early or late it is (for example *Due in 3 days*, *Due today* or *3 days overdue*)
+- Whether the reminder reached the member
+
+Lines in red need a follow-up. For example, a member with no email or mobile on file is still listed, so staff know to contact them.
+
+Each reminder is listed only once. If the email can't be sent, it's tried again the next day. Only the owner gets it, not staff or managers.
+
+Only members on a schedule get these reminders, so only they appear in the email.
+
+It's on by default. To turn it off, use **Email Me When Members Get Cash Reminders** in [Portal Settings](/docs/settings/portal-settings#scheduled-cash-invoices).
+
 #### Getting Paid
 When the member pays, open the invoice under **Financial** → **Invoices** and use:
 - **Record Payment** when you took the money: enter the full amount or a partial amount, or
