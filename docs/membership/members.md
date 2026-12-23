@@ -325,6 +325,7 @@ The row count and per-row quantity are both capped at 10. If a membership level 
 - **Pause/Resume** - Temporary subscription holds, with an optional pause fee (see [Pausing a Subscription](#pausing-a-subscription))
 - **Cancel** - End at the end of the paid period, or immediately, with or without a penalty fee
 - **Switch Level** - Move the member's subscription to another level, now or when their paid period ends (see [Switching a Member to Another Level](#-switching-a-member-to-another-level))
+- **Prepay months** - Take 2, 3, 6 or 12 months of payment at once (see [Prepaying Several Months](#prepay-months))
 
 ### 🔀 Switching a Member to Another Level
 
@@ -539,6 +540,86 @@ Use **Record Payment** on their invoice instead, so the membership is extended o
 - **Cancelling** the membership at the end of the paid period or on a date stops invoices from that date
 - Unpaid invoices don't deactivate the member on their own; what happens when someone doesn't pay is still up to your gym
 - Any pending invoices stay on the account for staff to collect or void
+
+### 💵 Prepaying Several Months {#prepay-months}
+
+A member can pay for 2, 3, 6 or 12 months at once. Their regular billing skips those months and starts again the day after the prepaid period ends, unless the prepay used up the plan's last billing cycles (see [Plans With a Fixed Number of Billing Cycles](#plans-with-a-fixed-number-of-billing-cycles)). You need the *Manage Memberships* permission (owners and managers always have it).
+
+Prepay works for monthly memberships of:
+- Members billed by card through ManageMemberships
+- Cash members with a paid-until date
+- Cash members billed on a schedule (see [Scheduled Cash Invoices](#scheduled-cash-invoices)), when the schedule bills every month
+
+#### Taking a Prepayment
+1. Open the member's **Subscriptions** tab
+2. Click **Prepay months** on the membership's card
+3. Pick how many under **Months**. The popup shows:
+   - The price per month × the number of months, for example *$40.00 per month × 3*
+   - Any coupons on the membership, for the months they apply to
+   - The **Processing fee** and **Tax**, when your gym charges them
+   - The **Total**
+   - The **Period covered**, for example *Jan 5 to Apr 4, 2027*
+   - The new date: **New next charge date** for a card member, **New paid-until date** for a cash member, or **New next invoice date** for a cash member on a schedule
+4. Click **Continue**, then confirm with **Charge $…** (card) or **Record $…** (cash)
+
+Coupons, tax and the processing fee only apply to card prepays. A cash prepay is the member's cash rate, or their schedule amount, times the number of months, just like a normal cash payment.
+
+:::info Card prepays use the primary card only
+The charge goes to the member's primary card, and other saved cards aren't tried. If a bank account is the primary payment method, prepay isn't offered. Account credit isn't used: the popup says *"Account credit $… is kept for later renewals."*
+:::
+
+#### After It's Paid
+- The membership card shows a **Prepaid until [date]** badge, with the last prepaid day
+- The next charge (or the paid-until date, or the next scheduled invoice) moves past the prepaid months. Normal billing starts again the day after the prepaid period ends, if the plan still has billing cycles left
+- The invoice is listed under **Financial** → **Invoices**. Its description includes the months, for example *3 months prepaid (Jan 5 to Apr 4, 2027)*, and the invoice page shows a **Prepaid period** line
+- **Check-in limits:** on a level with a check-in limit, a card prepay refills the member's check-ins each prepaid month, on the day a normal renewal would have. A cash prepay doesn't, the same as normal cash billing
+
+#### If the Card Is Declined
+Nothing changes. The prepay invoice is voided, and there's no late fee, no retry and no change to the member's status. You'll see *"The card was declined: … Nothing was changed, and the prepay invoice was voided."*
+
+#### If the Charge Can't Be Confirmed
+Once in a while the payment processor doesn't say whether a charge went through. Don't charge the member again. The membership card shows *"Prepay charge of $… on [date] is unconfirmed. Check Stripe for this payment, then choose:"* (or CardPointe, if that's your processor). Look for the payment there, then click:
+- **It went through**: the prepaid months are applied
+- **It didn't go through**: the prepay invoice is voided and nothing else changes
+
+Until you choose, the membership isn't billed for the months the prepay would cover. Switching, pausing, changing the billing date, adding items and adding a coupon aren't available, and the membership can only be cancelled immediately.
+
+#### While a Membership Is Prepaid
+Some changes would bill or skip months the member already paid for, so they wait until the prepaid period ends:
+
+| Action | What happens |
+|---|---|
+| **Pause** | Not available: *"Prepaid until [date]. Pausing isn't available during a prepaid period."* |
+| **Switch now** | Not available. The switch popup says *"Prepaid until [date]. Switch now isn't available."* **At period end** still works |
+| Adding items | Not available: *"This member prepaid until [date]. Add items after [date]."* |
+| **Update Next Invoice** | Only to the day after the prepaid period or later: *"This membership is prepaid until [date]. Choose [date] or later."* |
+| **Edit Schedule** | The due day and how often can't change: *"This member prepaid until [date]. The due day and how often they're billed can't change until [date]."* The amount can still change, and the schedule can still be turned off. The next invoice date can change too, but only to the day after the last prepaid day or later: *"This member prepaid until [date]. The first invoice date must be [date] or later."* |
+| **Prepay months** | Not offered again until the prepaid period ends |
+| Cancelling or ending early | Allowed, with a warning such as *"This member prepaid until [date]. Ending now loses the remaining prepaid months. No refund is made."* |
+
+:::warning No automatic refund
+Ending a prepaid membership early doesn't refund anything. If you agree to give money back, refund it yourself in your payment processor.
+:::
+
+#### Plans With a Fixed Number of Billing Cycles
+If a card member's level has **Max Billing Cycles** (see [Membership Levels](/docs/membership/membership-levels)), a prepay counts as that many cycles, and **Months** only offers what's left. If the prepay uses up the cycles that are left, billing doesn't start again after the prepaid period. With fewer than 2 cycles left, prepay isn't offered. Cash members on these levels can't prepay.
+
+#### When Prepay Months Isn't Offered
+The **Prepay months** button only appears when the membership can be prepaid. It doesn't appear for:
+- Memberships billed directly by Stripe (managed in Stripe)
+- Cash members with no paid-until date. Set one with **Collect Cash** first
+- Cash members on a level with **Max Billing Cycles**
+- Plans that aren't billed monthly
+- Memberships that aren't active, are paused or have a pause booked, are in a trial, have a switch scheduled, or are already set to end
+- Memberships with an unpaid invoice, or a charge that's still unconfirmed
+- Levels that don't renew
+- Memberships that are already prepaid
+- Card members with no primary card, a bank account as their primary payment method, or no upcoming billing date
+- Gyms that take card payments outside ManageMemberships
+
+#### Reports
+- [Financial Transactions](/docs/reports/financial): the **Membership prepayments** filter lists card and cash prepayments
+- [Collected MRR](/docs/settings/dashboard-widgets#collected-mrr): a prepay is spread across the months it covers. For example, $120 for 3 months counts as $40 in each of those months
 
 ---
 

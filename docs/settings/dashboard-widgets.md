@@ -59,6 +59,7 @@ Shows your Monthly Recurring Revenue (MRR) due this billing period, from monthly
 - Collected reflects net revenue actually received this period from monthly-recurring members, with any refunds already netted out.
 - Outstanding is the remaining balance still expected from those same monthly-recurring members before the total is fully collected. It's never shown as a negative number.
 - Fees from [triggers that create invoices](/docs/settings/triggers#create-invoice) aren't counted.
+- A [prepayment for several months](/docs/membership/members#prepay-months) counts in each month it covers, not all in the month it was paid. For example, $120 for 3 months counts as $40 in each of those months.
 - The MRR total and the collected figure are drawn from slightly different underlying data, so they can occasionally not add up exactly — for example, right after a member changes plans mid-period. Small mismatches like this are expected and not a sign of a data error.
 
 Use it to gauge collection health at a glance during the month — a large outstanding slice partway through the billing period may be worth following up on with members whose payments have declined.
