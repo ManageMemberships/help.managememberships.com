@@ -306,9 +306,12 @@ When it's on, these settings appear under it. Click **Save Settings** to keep yo
 - **Reminder: Days Before Due**: how many days before the due date the member is reminded. Default is **3**.
 - **Remind on the Due Date**: reminds the member on the due date itself. Default is **on**.
 - **Reminder: Days After Due (if unpaid)**: how many days after the due date an unpaid invoice gets one more reminder. Default is **3**.
-- **Email Me When Members Get Cash Reminders**: once a day, emails you a list of the cash members who were due a reminder, including members with no email or mobile on file. Default is **on**. See [Owner's Daily Email](/docs/membership/members#owners-daily-email).
 
 Set either number to **0** to turn that reminder off. Reminders go by email, and by text to members with a mobile number who haven't opted out of texts.
+
+### Email Me About Cash Members Due or Ending Soon
+
+Once a day, emails you a list of cash members who were due a payment reminder, and cash members whose membership ends in the next 3 days without a renewal. Members with no email or mobile on file are included. It's always shown, even when **Scheduled Cash Invoices** is off. Default is **on**. See [Owner's Daily Email](/docs/membership/members#owners-daily-email).
 
 ### Suppress Owner Welcome Emails
 
