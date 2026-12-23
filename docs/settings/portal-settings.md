@@ -301,11 +301,12 @@ The longest a pause can last, as a whole number of months from **1** to **60**. 
 
 When enabled, staff can put individual cash members on a billing schedule: an invoice is added on each due date and the member gets automatic reminders. Default is **off**. Existing cash members aren't affected until you turn it on and put a member on a schedule. See [Scheduled Cash Invoices](/docs/membership/members#scheduled-cash-invoices) for how to set one up and how payments work.
 
-When it's on, three reminder settings appear under it. Click **Save Settings** to keep your changes.
+When it's on, these settings appear under it. Click **Save Settings** to keep your changes.
 
 - **Reminder: Days Before Due**: how many days before the due date the member is reminded. Default is **3**.
 - **Remind on the Due Date**: reminds the member on the due date itself. Default is **on**.
 - **Reminder: Days After Due (if unpaid)**: how many days after the due date an unpaid invoice gets one more reminder. Default is **3**.
+- **Email Me When Members Get Cash Reminders**: once a day, emails you a list of the cash members who were due a reminder, including members with no email or mobile on file. Default is **on**. See [Owner's Daily Email](/docs/membership/members#owners-daily-email).
 
 Set either number to **0** to turn that reminder off. Reminders go by email, and by text to members with a mobile number who haven't opted out of texts.
 
