@@ -543,7 +543,7 @@ Use **Record Payment** on their invoice instead, so the membership is extended o
 
 ### 💵 Prepaying Several Months {#prepay-months}
 
-A member can pay for 2, 3, 6 or 12 months at once. Their regular billing skips those months and starts again the day after the prepaid period ends. You need the *Manage Memberships* permission (owners and managers always have it).
+A member can pay for 2, 3, 6 or 12 months at once. Their regular billing skips those months and starts again the day after the prepaid period ends, unless the prepay used up the plan's last billing cycles (see [Plans With a Fixed Number of Billing Cycles](#plans-with-a-fixed-number-of-billing-cycles)). You need the *Manage Memberships* permission (owners and managers always have it).
 
 Prepay works for monthly memberships of:
 - Members billed by card through ManageMemberships
@@ -570,7 +570,7 @@ The charge goes to the member's primary card, and other saved cards aren't tried
 
 #### After It's Paid
 - The membership card shows a **Prepaid until [date]** badge, with the last prepaid day
-- The next charge (or the paid-until date, or the next scheduled invoice) moves past the prepaid months. Normal billing starts again the day after the prepaid period ends
+- The next charge (or the paid-until date, or the next scheduled invoice) moves past the prepaid months. Normal billing starts again the day after the prepaid period ends, if the plan still has billing cycles left
 - The invoice is listed under **Financial** → **Invoices**. Its description includes the months, for example *3 months prepaid (Jan 5 to Apr 4, 2027)*, and the invoice page shows a **Prepaid period** line
 - **Check-in limits:** on a level with a check-in limit, a card prepay refills the member's check-ins each prepaid month, on the day a normal renewal would have. A cash prepay doesn't, the same as normal cash billing
 
@@ -593,7 +593,7 @@ Some changes would bill or skip months the member already paid for, so they wait
 | **Switch now** | Not available. The switch popup says *"Prepaid until [date]. Switch now isn't available."* **At period end** still works |
 | Adding items | Not available: *"This member prepaid until [date]. Add items after [date]."* |
 | **Update Next Invoice** | Only to the day after the prepaid period or later: *"This membership is prepaid until [date]. Choose [date] or later."* |
-| **Edit Schedule** | The due day and how often can't change: *"This member prepaid until [date]. The due day and how often they're billed can't change until [date]."* The amount can still change, and the schedule can still be turned off. The next invoice date can change too, but not to a date before the prepaid period ends: *"This member prepaid until [date]. The first invoice date must be [date] or later."* |
+| **Edit Schedule** | The due day and how often can't change: *"This member prepaid until [date]. The due day and how often they're billed can't change until [date]."* The amount can still change, and the schedule can still be turned off. The next invoice date can change too, but only to the day after the last prepaid day or later: *"This member prepaid until [date]. The first invoice date must be [date] or later."* |
 | **Prepay months** | Not offered again until the prepaid period ends |
 | Cancelling or ending early | Allowed, with a warning such as *"This member prepaid until [date]. Ending now loses the remaining prepaid months. No refund is made."* |
 
@@ -602,7 +602,7 @@ Ending a prepaid membership early doesn't refund anything. If you agree to give 
 :::
 
 #### Plans With a Fixed Number of Billing Cycles
-If a card member's level has **Max Billing Cycles** (see [Membership Levels](/docs/membership/membership-levels)), a prepay counts as that many cycles, and **Months** only offers what's left. With fewer than 2 cycles left, prepay isn't offered. Cash members on these levels can't prepay.
+If a card member's level has **Max Billing Cycles** (see [Membership Levels](/docs/membership/membership-levels)), a prepay counts as that many cycles, and **Months** only offers what's left. If the prepay uses up the cycles that are left, billing doesn't start again after the prepaid period. With fewer than 2 cycles left, prepay isn't offered. Cash members on these levels can't prepay.
 
 #### When Prepay Months Isn't Offered
 The **Prepay months** button only appears when the membership can be prepaid. It doesn't appear for:
