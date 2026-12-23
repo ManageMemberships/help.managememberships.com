@@ -525,18 +525,29 @@ The member is reminded before, on and after the due date, following the reminder
 Each reminder is sent once. To send one yourself while the invoice is unpaid, click **Send Reminder** on the invoice (**Remind** on smaller screens).
 
 #### Owner's Daily Email {#owners-daily-email}
-On days when any member is due a reminder, the gym owner gets one email listing them all, after the reminders go out. The subject is *Cash payment reminders — (your gym's name)*. Each line shows:
+Once a day, after the reminders go out, the gym owner gets one email about cash members who need attention. It can have two parts:
+- **Cash payment reminders**: members on a schedule who were due a reminder
+- **Cash memberships ending soon**: cash members whose last day is within the next 3 days and who haven't renewed, so staff can collect the renewal before access stops
+
+The subject depends on what's in it: *Cash payment reminders — (your gym's name)*, *Cash memberships ending soon — (your gym's name)*, or *Cash payments due and memberships ending — (your gym's name)*. On days with nothing to list, no email is sent.
+
+Each payment reminder line shows:
 - The member's name, linked to their page
 - The amount, the due date, and how early or late it is (for example *Due in 3 days*, *Due today* or *3 days overdue*)
 - Whether the reminder reached the member
 
 Lines in red need a follow-up. For example, a member with no email or mobile on file is still listed, so staff know to contact them.
 
-Each reminder is listed only once. If the email can't be sent, it's tried again the next day. Only the owner gets it, not staff or managers.
+Each ending-soon line shows:
+- The member's name, linked to their page
+- Their usual rate, their last day, and how many days are left (for example *Ends in 3 days* or *Ends today*)
+- *Not renewed yet*
 
-Only members on a schedule get these reminders, so only they appear in the email.
+Members on a schedule, members whose membership was cancelled, and members who already renewed aren't listed as ending soon. A member who renews before the email goes out is left out of it. This part works even if your gym doesn't use Scheduled Cash Invoices.
 
-It's on by default. To turn it off, use **Email Me When Members Get Cash Reminders** in [Portal Settings](/docs/settings/portal-settings#scheduled-cash-invoices).
+Each reminder and each end date is listed only once. If the email can't be sent, it's tried again the next day. Only the owner gets it, not staff or managers.
+
+It's on by default. To turn it off, use **Email Me About Cash Members Due or Ending Soon** in [Portal Settings](/docs/settings/portal-settings#email-me-about-cash-members-due-or-ending-soon).
 
 #### Getting Paid
 When the member pays, open the invoice under **Financial** → **Invoices** and use:
