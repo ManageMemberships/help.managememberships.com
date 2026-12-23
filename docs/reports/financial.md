@@ -17,9 +17,14 @@ You can view all incoming payments, fees, and net totals for your gym using the 
 ### Membership Filter
 Use the **Membership Filter** dropdown to focus on specific transaction types:
 - **All Transactions** - Shows every transaction (default)
-- **Include Monthly Only** - Shows only transactions with "monthly" in the description
-- **Exclude Monthly** - Hides all transactions containing "monthly" in the description
+- **Monthly Memberships** - Shows only transactions from memberships billed every month
+- **Yearly Memberships** - Shows only transactions from memberships billed every year
+- **Quarterly Memberships** - Shows only transactions from memberships billed every 3 months
+- **Semi-Annual Memberships** - Shows only transactions from memberships billed every 6 months
+- **Weekly Memberships** - Shows only transactions from memberships billed every week
 - **Every 2 weeks Memberships** - Shows only transactions from memberships billed every 2 weeks
+- **Membership prepayments** - Shows only payments for several months at once, by card or cash, including declined card attempts. See [Prepaying Several Months](/docs/membership/members#prepay-months). Prepayments don't show under the billing-period filters above
+- **Exclude Memberships** - Hides membership transactions (sign-ups, renewals, cash memberships, prepayments and one-time membership purchases), so you see everything else
 
 ### Hide $0 Transactions
 Check the **Hide $0 Transactions** checkbox to remove any transactions with zero amounts from your view. This helps focus on revenue-generating activities.
