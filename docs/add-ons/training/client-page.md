@@ -99,7 +99,7 @@ A **personal record (PR)** is a set that beats every earlier day in one of these
 - the heaviest weight yet
 - for exercises without weight, more reps
 - for exercises measured by time, the longest time yet
-- for exercises measured by distance, the farthest distance yet (1.5 km beats 1,400 m)
+- for exercises measured by distance, the farthest distance yet (1.5 km beats 1,400 m, but 100 ft doesn't beat 50 m)
 
 The first day an exercise is logged is never a PR, and a tie is never a PR. Times are charted as minutes and seconds, and distances in the unit last used.
 

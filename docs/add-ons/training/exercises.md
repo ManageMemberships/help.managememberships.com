@@ -53,7 +53,7 @@ Each exercise is measured one of four ways. This is how members log it:
 | **Weight: sets × reps @ weight** | Lifts such as a bench press |
 | **Reps: sets × reps, no weight** | Bodyweight moves such as push-ups or burpees |
 | **Time: sets × time** | Holds and timed work such as a plank |
-| **Distance: sets × distance** | Rows and runs, in m, km or mi |
+| **Distance: sets × distance** | Rows and runs, in m, km, mi or ft |
 
 Default exercises already have the right type, for example the planks are measured by time and the rowing machine by distance. Exercises that aren't measured by weight show their type next to the name.
 
