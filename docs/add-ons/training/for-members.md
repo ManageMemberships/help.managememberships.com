@@ -77,7 +77,7 @@ To log an exercise:
    - **Weight** exercises: **Weight** and **Reps**
    - **Reps** exercises: **Reps**
    - **Time** exercises: **Time**, in seconds (*45*) or minutes and seconds (*1:30*). If you type only seconds, a hint shows the time, for example *= 1:30* under *90*.
-   - **Distance** exercises: **Distance**, in the unit your coach chose (m, km or mi)
+   - **Distance** exercises: **Distance**, in the unit your coach chose (m, km, mi or ft)
 
    You can also enter the **RPE**: how hard the set felt, where 10 means you had no reps left.
 2. Use **Add set** or **✕** to change the number of sets.
@@ -93,7 +93,7 @@ If exercises are grouped as **Superset A**, do them back to back: one set of eac
 | Weight | 0 to 2,000 lb (907 kg), or empty |
 | Reps | 1 to 100 |
 | Time | Up to 99:59 |
-| Distance | Above 0, up to 100,000 m, 100 km or 100 mi, with up to 2 decimals |
+| Distance | Above 0, up to 100,000 m, 100 km, 100 mi or 10,000 ft, with up to 2 decimals |
 | RPE | 1 to 10, in half steps |
 
 If you missed a workout, you can log it later by going back to its week.

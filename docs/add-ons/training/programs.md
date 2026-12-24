@@ -132,9 +132,11 @@ Each exercise row is measured one of four ways. A new row starts with the exerci
 | **Weight** | Sets × reps @ weight |
 | **Reps** | Sets × reps, with no weight, for example push-ups |
 | **Time** | Sets × a time, for example a plank |
-| **Distance** | Sets × a distance, for example a row. Choose **m**, **km** or **mi** on the row. Numbers are never converted between units. |
+| **Distance** | Sets × a distance, for example a row. Choose **m**, **km**, **mi** or **ft** on the row. Numbers are never converted between units. |
 
 ![A row measured by distance, with m, km and mi](/img/training/programs-measured-by.png)
+
+Use **ft** for work that is often planned in feet, such as sled pushes, lunges, sprints, carries and marches. The default **Sled Push** and **Sled Pull** are measured by **Weight**, so set their row to **Distance** first.
 
 If changing a row's type would clear values you typed, you're asked **Change how \{exercise\} is measured?** first. The number of sets, rest and RPE always stay. Between Weight and Reps, the reps stay too.
 
@@ -151,7 +153,7 @@ Each set is its own row, so one set can differ from the others, for example a he
 | **Reps** | Weight and Reps rows. A whole number from 1 to 100, or short text such as *amrap*, *10 each side* or *8-12* (up to 20 characters). |
 | **Weight** | Weight rows. A number up to 2,000 lb (907 kg) with up to 2 decimals, or short text such as *bw*, *70%* or *light*. Leave it empty for no weight. On a row based on a lift, *70%* means 70% of the member's training max (see [Basing a row on a lift](#basing-a-row-on-a-lift)). |
 | **Time** | Time rows. Seconds (*45*) or minutes and seconds (*1:30*), up to 99:59. Members see it as *45 sec* or *1:30*. |
-| **Distance** | Distance rows. A number above 0 with up to 2 decimals, up to 100,000 m, 100 km or 100 mi. |
+| **Distance** | Distance rows. A number above 0 with up to 2 decimals, up to 100,000 m, 100 km, 100 mi or 10,000 ft. |
 | **Rest** | A time like *2:00*, or a number of seconds, up to 60:00 |
 | **RPE** | The target effort, from 1 to 10 in half steps (like 7.5), where 10 means no reps left. Optional. |
 
@@ -177,8 +179,9 @@ Type the sets in the **Quick fill** box and click **Fill**, or press Enter:
 | `3x0:45` | On a Time row: 3 sets of 45 seconds |
 | `5x100m` | On a Distance row: 5 sets of 100 m |
 | `3x1.5km` | On a Distance row: 3 sets of 1.5 km |
+| `3x100ft` | On a Distance row: 3 sets of 100 ft |
 
-You can write the "x" as `x`, `×` or `*`. A weight or RPE only changes the sets when you type one. `@0` clears the weight.
+You can write the "x" as `x`, `×` or `*`. A weight or RPE only changes the sets when you type one. `@0` clears the weight. On a Distance row, a unit you type (`m`, `km`, `mi` or `ft`) also switches the row to that unit.
 
 ![Quick fill box with 4x8 @40 rpe8 typed, before clicking Fill](/img/training/programs-quick-fill.png)
 
